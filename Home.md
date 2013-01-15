@@ -1,4 +1,4 @@
-Welcome to the [OpenGeoSys](http://www.opengeosys.com) wiki!
+Welcome to the [OpenGeoSys](http://www.opengeosys.org) wiki!
 
 ## Math test:
 
