@@ -4,7 +4,7 @@
 <td> OGS5 </td>
 <td> OGS6 </td>
 </tr>
-<tr> <td> Line </td>
+<tr> <td> Line2 / Line3 </td>
 <td> 
 ```
 0----2----1
@@ -12,7 +12,7 @@
 </td>
 <td> same </td>
 </tr>
-<tr> <td> Triangle </td>
+<tr> <td> Tri3 / Tri6 </td>
 <td> 
 ```
           2
@@ -28,7 +28,7 @@
 </td>
 <td> same </td>
 </tr>
-<tr> <td> Quadrilateral </td>
+<tr> <td> Quad4 / Quad8 </td>
 <td> 
 ```
               6
@@ -44,7 +44,7 @@
 </td>
 <td> same </td>
 </tr>
-<tr> <td> Tetrahedral </td>
+<tr> <td> Tet4 / Tet10 </td>
 <td> 
 ```
           3
@@ -80,7 +80,7 @@
 ```
 </td>
 </tr>
-<tr> <td> Hexahedral </td>
+<tr> <td> Hex8 / Hex20 </td>
 <td> 
 ```
                10
@@ -124,7 +124,7 @@
 ```
 </td>
 </tr>
-<tr> <td> Prism </td>
+<tr> <td> Pri6 / Pri15 </td>
 <td> 
 ```
             5
@@ -166,7 +166,7 @@
 ```
 </td>
 </tr>
-<tr> <td> Pyramid </td>
+<tr> <td> Pyra5 / Pyra13 </td>
 <td> 
 ```
                4
