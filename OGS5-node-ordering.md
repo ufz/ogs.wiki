@@ -1,9 +1,19 @@
-Line
+<table>
+<tr>
+<td> Element type </td>
+<td> OGS5 </td>
+<td> OGS6 </td>
+</tr>
+<tr> <td> Line </td>
+<td> 
 ```
 0--------1
 ```
-
-Triangle
+</td>
+<td> same </td>
+</tr>
+<tr> <td> Triangle </td>
+<td> 
 ```
           2
           o
@@ -15,8 +25,11 @@ Triangle
     0-----------1
           0
 ```
-
-Quad
+</td>
+<td> same </td>
+</tr>
+<tr> <td> Quadrilateral </td>
+<td> 
 ```
               2
         3-----------2
@@ -28,8 +41,11 @@ Quad
         0-----------1
               0
 ```
-
-Tetra
+</td>
+<td> same </td>
+</tr>
+<tr> <td> Tetrahedral </td>
+<td> 
 ```
           3
          /|\
@@ -45,8 +61,11 @@ Tetra
          \|/
           1
 ```
-
-Hex
+</td>
+<td> same </td>
+</tr>
+<tr> <td> Hexahedral </td>
+<td> 
 ```
                 10
           7-----------6
@@ -66,8 +85,31 @@ Hex
     0-----------1
           0
 ```
-
-Prism
+</td>
+<td>
+```
+                10
+          7-----------6
+         /:          /|
+        / :         / |
+     11/  :        /9 |
+      /  7:       /   | 6
+     /    : 8    /    |
+    4-----------5     |
+    |     :     | 2   |
+    |     3.....|.....2
+    |    .      |    /
+  4 |   .       |5  /
+    | 3.        |  / 1
+    | .         | /
+    |.          |/
+    0-----------1
+          0
+```
+</td>
+</tr>
+<tr> <td> Prism </td>
+<td> 
 ```
             5
            / \
@@ -86,8 +128,11 @@ Prism
       0-----------1
             0
 ```
-
-Pyramid
+</td>
+<td> same </td>
+</tr>
+<tr> <td> Pyramid </td>
+<td> 
 ```
                4
              //|\
@@ -104,3 +149,9 @@ Pyramid
   0------------1
         0
 ```
+</td>
+<td> same </td>
+</tr>
+</table>
+
+
