@@ -102,3 +102,7 @@ git diff-index --cached -z --name-only "$against" \
 # If there are whitespace errors, print the offending file names and fail.
 exec git diff-index --check --cached $against --
 ```
+
+# References
+
+This is based on the pre-commit hook shipped with git and on https://dx13.co.uk/articles/2015/4/3/Setting-up-git-clang-format.html (retrieved 2017-07-24).
