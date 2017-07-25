@@ -1,5 +1,9 @@
 This page describes how to set up a pre-commit hook that checks code formatting.
 
+# Disclaimer
+
+No warranty is given that the presented pre-commit hook works as expected and that it does not destroy anything. Use at your own risk!
+
 # Operating system
 
 This should work on Linux.
