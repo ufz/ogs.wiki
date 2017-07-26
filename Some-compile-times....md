@@ -5,7 +5,7 @@
 
 set -e
 
-export MAKEFLAG="-j3"
+export MAKEFLAGS="-j3"
 
 (
     cd ../src
