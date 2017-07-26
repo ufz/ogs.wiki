@@ -85,3 +85,19 @@ real	0m15,544s
 user	0m26,212s
 sys	0m1,759s
 ```
+
+## For reference: fixed-size Eigen matrices, three threads, ccache not disabled (but maybe not effective)
+
+initial build:
+```
+real	55m52,166s
+user	63m0,470s
+sys	7m32,749s
+```
+
+build after change:
+```
+real	2m6,759s
+user	2m11,119s
+sys	0m2,841s
+```
