@@ -50,6 +50,7 @@ time make ogs
 # Some results
 
 Summary: Initial compile time: ~ 10 minutes, compilation of changes only: ~ 16 seconds.
+Changing only ProcessLib/SmallDeformation/SmallDeformationFEM.h took ~20 seconds in the second build.
 
 ```
 [...]
