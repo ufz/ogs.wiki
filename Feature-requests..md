@@ -1,12 +1,24 @@
+- VTU input for all BCs (WIP https://github.com/ufz/ogs/pull/1891)
+- Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
+
+- Lower order output of p on quadratic nodes
 - Integration point data output (ProtoBuf) (https://github.com/ufz/ogs/issues/1660)
+  - Pre/post processing
+
 - Nodal source terms (Direct bcs)
 - Extend element's normals to quadratic elements
-- VTU input for all BCs (WIP https://github.com/ufz/ogs/pull/1891)
-- Watershed algorithm needed for fast neighbour search
+- Constraints btw DOFs/ periodic BCs /normal dspl.
+
 - Process dependent boundary conditions (https://github.com/ufz/ogs/issues/1659)
 
-- Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
-- Tag <output> twice to be given #1865
+- Phreqc interface
+- Watershed algorithm needed for fast neighbour search
+- FD nonlocal local asm tangent stiffness.
+- Example InSite Lib output along lines / time
+- AutoDiff
+- ProcessCoupling on boundaries
+
+- Tag `<output>` twice to be given #1865
 - petsc, output files #1761
 - 2D mesh in x-z domain does not work ##1746
 - XML lint on merges to ogs-data #1696
