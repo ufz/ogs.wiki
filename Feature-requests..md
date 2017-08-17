@@ -12,7 +12,7 @@
 - Process dependent boundary conditions (https://github.com/ufz/ogs/issues/1659)
 
 - Phreqc interface
-- Watershed algorithm needed for fast neighbour search
+- ~~Watershed algorithm needed for fast neighbour search~~ Done https://github.com/ufz/ogs/pull/1904
 - FD nonlocal local asm tangent stiffness.
 - Example InSite Lib output along lines / time
 - AutoDiff
