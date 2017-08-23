@@ -6,7 +6,7 @@
   - Pre/post processing
 
 - Nodal source terms (Direct bcs)
-- Extend element's normals to quadratic elements
+- Extend element's normals to quadratic elements (WIP https://github.com/endJunction/ogs/tree/HigherOrderElementNormals)
 - Constraints btw DOFs/ periodic BCs /normal dspl.
 
 - Process dependent boundary conditions (https://github.com/ufz/ogs/issues/1659)
