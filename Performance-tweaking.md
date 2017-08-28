@@ -9,4 +9,5 @@ Usually this safety features take some cycles to run resulting in slower than po
  - Choose native cpu architecture (this is default): OGS_CPU_ARCHITECTURE=native
  - Use fixed size matrices: OGS_EIGEN_DYNAMIC_SHAPE_MATRICES=OFF
  - Don't initialize matrices by default: OGS_EIGEN_INITIALIZE_MATRICES_BY_NAN=OFF
+ - Enable Eigen's vectorization: EIGEN_DONT_VECTORIZE=OFF (__Warning__: Using vectorization might lead to unpredictable behaviour for Eigen >= 3.3. See [#1881](https://github.com/ufz/ogs/issues/1881) ff.)
  - Potentially reduce log level choosing between OGS_LOG_LEVEL=LOGOG_LEVEL_DEBUG (most verbose), LOGOG_LEVEL_INFO, LOGOG_LEVEL_WARN, LOGOG_LEVEL_ERROR, LOGOG_LEVEL_NONE (no output at all)
