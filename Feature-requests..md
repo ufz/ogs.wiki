@@ -14,7 +14,9 @@
 - Extend element's normals to quadratic elements (WIP https://github.com/endJunction/ogs/tree/HigherOrderElementNormals)
 - Constraints btw DOFs/ periodic BCs /normal dspl.
 
+- Mass lumping
 - Process dependent boundary conditions (https://github.com/ufz/ogs/issues/1659)
+- FEM-FCT (http://ta.twi.tudelft.nl/nw/users/matthias/publications/TecRep215.pdf)
 
 - Phreqc interface
 - ~~Watershed algorithm needed for fast neighbour search~~ Done https://github.com/ufz/ogs/pull/1904
