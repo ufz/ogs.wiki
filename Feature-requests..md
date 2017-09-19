@@ -1,4 +1,7 @@
 - VTU input for all BCs (WIP https://github.com/ufz/ogs/pull/1891)
+
+  don't drop gml support, preprocessing tools to convert gml->vtu are fine & welcome
+
 - Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
 
 - Lower order output of p on quadratic nodes
