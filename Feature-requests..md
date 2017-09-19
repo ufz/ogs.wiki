@@ -4,6 +4,8 @@
 
 - Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
 
+- time stepping based on number of (non-)linear iterations
+
 - Lower order output of p on quadratic nodes
 - Integration point data output (ProtoBuf) (https://github.com/ufz/ogs/issues/1660)
   - Pre/post processing
