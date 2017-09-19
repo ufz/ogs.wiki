@@ -30,7 +30,7 @@
 - Fix or delete Crank-Nicolson #1148 @chleh, fixing it unfixable with the current interface. Going to delete it. Ready for PR. (I'd rather keep it (renamed) if the tests are good. endJ)
 - DUNE
 
-
+- BCs: functions for input & constrained/conditional 
 
 ### From issues
 
