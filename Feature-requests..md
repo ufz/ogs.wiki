@@ -10,9 +10,9 @@
 - Integration point data output (ProtoBuf) (https://github.com/ufz/ogs/issues/1660)
   - Pre/post processing
 
-- Nodal source terms (Direct bcs)
+- Nodal source terms (Direct bcs)!
 - Extend element's normals to quadratic elements (WIP https://github.com/endJunction/ogs/tree/HigherOrderElementNormals)
-- Constraints btw DOFs/ periodic BCs /normal dspl.
+- Constraints btw DOFs/ periodic BCs /normal dspl. / functions on BCs
 
 - Mass lumping
 - Process dependent boundary conditions (https://github.com/ufz/ogs/issues/1659)
@@ -33,8 +33,6 @@
 - Large deformations
 - Fix or delete Crank-Nicolson #1148 @chleh, fixing it unfixable with the current interface. Going to delete it. Ready for PR. (I'd rather keep it (renamed) if the tests are good. endJ)
 - DUNE
-
-- BCs: functions for input & constrained/conditional 
 
 ### From issues
 
