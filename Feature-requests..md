@@ -1,29 +1,25 @@
 - VTU input for all BCs (Neumann is done https://github.com/ufz/ogs/pull/1891, Dirichlet is WIP https://github.com/endJunction/ogs/tree/NonuniformDirichlet)
   - don't drop gml support, preprocessing tools to convert gml->vtu are fine & welcome
   - transient Dirichlet/Neumann BCs from vtus
-
-- Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
-
-- time stepping based on number of (non-)linear iterations
-
-- Lower order output of p on quadratic nodes
-- Integration point data output (ProtoBuf) (https://github.com/ufz/ogs/issues/1660)
-  - Pre/post processing
-
 - Nodal source terms (Direct bcs)!
+- Lower order output of p on quadratic nodes
+- Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
+- time stepping based on number of (non-)linear iterations
 - Extend element's normals to quadratic elements (WIP https://github.com/endJunction/ogs/tree/HigherOrderElementNormals)
 - Constraints btw DOFs/ periodic BCs /normal dspl. / functions on BCs
 
-- Mass lumping
 - Process dependent boundary conditions (https://github.com/ufz/ogs/issues/1659)
-- FEM-FCT (http://ta.twi.tudelft.nl/nw/users/matthias/publications/TecRep215.pdf)
+- ProcessCoupling on boundaries
+- Integration point data output (ProtoBuf) (https://github.com/ufz/ogs/issues/1660)
+  - Pre/post processing
 
 - Phreqc interface
 - ~~Watershed algorithm needed for fast neighbour search~~ Done https://github.com/ufz/ogs/pull/1904
 - FD nonlocal local asm tangent stiffness.
 - Example InSite Lib output along lines / time
+- Mass lumping
+- FEM-FCT (http://ta.twi.tudelft.nl/nw/users/matthias/publications/TecRep215.pdf)
 - AutoDiff
-- ProcessCoupling on boundaries
 
 - Tag `<output>` twice to be given #1865
 - petsc, output files #1761
