@@ -1,6 +1,6 @@
 - VTU input for all BCs (Neumann is done https://github.com/ufz/ogs/pull/1891, Dirichlet is WIP https://github.com/endJunction/ogs/tree/NonuniformDirichlet)
-
-  don't drop gml support, preprocessing tools to convert gml->vtu are fine & welcome
+  - don't drop gml support, preprocessing tools to convert gml->vtu are fine & welcome
+  - transient Dirichlet/Neumann BCs from vtus
 
 - Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
 
