@@ -1,7 +1,7 @@
 - VTU input for all BCs (Neumann is done https://github.com/ufz/ogs/pull/1891, Dirichlet is done https://github.com/ufz/ogs/pull/1952)
   - don't drop gml support, preprocessing tools to convert gml->vtu are fine & welcome
   - transient Dirichlet/Neumann BCs from vtus
-- Nodal source terms (Direct bcs)!
+- Nodal source terms (Direct bcs)! 
 - Lower order output of p on quadratic nodes
 - Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
 - time stepping based on number of (non-)linear iterations
