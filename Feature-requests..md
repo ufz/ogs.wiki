@@ -5,13 +5,13 @@
 - Lower order output of p on quadratic nodes
 - Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
 - time stepping based on number of (non-)linear iterations
+- Integration point data output (ProtoBuf) (https://github.com/ufz/ogs/issues/1660)
+  - Pre/post processing
 - Extend element's normals to quadratic elements (WIP https://github.com/endJunction/ogs/tree/HigherOrderElementNormals)
 - Constraints btw DOFs/ periodic BCs /normal dspl. / functions on BCs
 
 - Process dependent boundary conditions (https://github.com/ufz/ogs/issues/1659)
 - ProcessCoupling on boundaries
-- Integration point data output (ProtoBuf) (https://github.com/ufz/ogs/issues/1660)
-  - Pre/post processing
 
 - Phreqc interface
 - ~~Watershed algorithm needed for fast neighbour search~~ Done https://github.com/ufz/ogs/pull/1904
