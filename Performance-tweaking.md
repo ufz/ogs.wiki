@@ -14,4 +14,4 @@ Usually this safety features take some cycles to run resulting in slower than po
 
 General compilation flags improving the performance for gcc and clang compilers:
  - Enable link time optimizations using `-flto` (this reduces the binary size and might save few function calls)
- - Use profile guided optimizations. Requires two compilations, one for getting the statistics (`-fprofile-instr-generate` flag for the clang compiler), and another using those measurements (`-ffprofile-instr-use=profile.data`).
+ - Use profile guided optimizations. Requires two compilations, one for getting the statistics (`-fprofile-instr-generate` flag for the clang compiler), and another using those measurements (`-ffprofile-instr-use=profile.data`). See [Clang Compiler User's Manual # Profiling with instrumentation](https://clang.llvm.org/docs/UsersManual.html#profiling-with-instrumentation)
