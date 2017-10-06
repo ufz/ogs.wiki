@@ -1,1 +1,0 @@
-Moved to [ufz/ogs-utils](http://github.com/ufz/ogs-utils/tree/master/dev/code-formatting/clang-format-series-of-commits).

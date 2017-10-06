@@ -1,0 +1,2 @@
+ - Applying clang format to a series of commits moved to [ufz/ogs-utils](http://github.com/ufz/ogs-utils/tree/master/dev/code-formatting/clang-format-series-of-commits).
+ - Use clang format inside a pre commit hook moved to [ufz/ogs-utils](http://github.com/ufz/ogs-utils/tree/master/dev/code-formatting/clang-format-pre-commit-hook).
