@@ -1,6 +1,6 @@
 # Function call traces
 
-Traces can be easily generated using [uftrace](https://github.com/namhyung/uftrace) utility.
+Traces can be easily generated using [uftrace](https://github.com/namhyung/uftrace) utility. This approach requires the `-finstrument-functions` flag for the compilation.
 
 # Memory access errors
 
