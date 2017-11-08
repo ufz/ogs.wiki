@@ -1,12 +1,13 @@
 - VTU input for all BCs (Neumann is done https://github.com/ufz/ogs/pull/1891, Dirichlet is done https://github.com/ufz/ogs/pull/1952)
   - don't drop gml support, preprocessing tools to convert gml->vtu are fine & welcome
   - transient Dirichlet/Neumann BCs from vtus
-- Nodal source terms (Direct bcs)! 
+- Nodal source terms (Direct bcs)!
 - Lower order output of p on quadratic nodes
 - Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
 - time stepping based on number of (non-)linear iterations
 - Integration point data output (ProtoBuf) (https://github.com/ufz/ogs/issues/1660)
   - Pre/post processing
+  - Better idea is to allow e.g. sigma to be set from the prj file as constant/point/cell -data or (stored as struct of arrays in vtu) integration-point data vtk-fields.
 - Extend element's normals to quadratic elements (WIP https://github.com/endJunction/ogs/tree/HigherOrderElementNormals)
 - Constraints btw DOFs/ periodic BCs /normal dspl. / functions on BCs
 
