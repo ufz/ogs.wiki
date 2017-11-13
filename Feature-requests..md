@@ -2,6 +2,8 @@
   - don't drop gml support, preprocessing tools to convert gml->vtu are fine & welcome
   - transient Dirichlet/Neumann BCs from vtus
 - Nodal source terms (Direct bcs)!
+  - Nodal source terms work (https://github.com/ufz/ogs/pull/1977)
+  - Areal options (see issue https://github.com/ufz/ogs/issues/1986)
 - Lower order output of p on quadratic nodes
 - Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
 - time stepping based on number of (non-)linear iterations
@@ -14,7 +16,7 @@
 - Process dependent boundary conditions (https://github.com/ufz/ogs/issues/1659)
 - ProcessCoupling on boundaries
 
-- Phreqc interface
+- Phreeqc interface
 - ~~Watershed algorithm needed for fast neighbour search~~ Done https://github.com/ufz/ogs/pull/1904
 - FD nonlocal local asm tangent stiffness.
 - Example InSite Lib output along lines / time
