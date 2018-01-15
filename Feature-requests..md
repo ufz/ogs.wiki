@@ -1,3 +1,4 @@
+- 2D simulations in xz, yz, and arbitrary 3D space. https://github.com/ufz/ogs/issues/1746
 - VTU input for all BCs (Neumann is done https://github.com/ufz/ogs/pull/1891, Dirichlet is done https://github.com/ufz/ogs/pull/1952)
   - don't drop gml support, preprocessing tools to convert gml->vtu are fine & welcome
   - transient Dirichlet/Neumann BCs from vtus
