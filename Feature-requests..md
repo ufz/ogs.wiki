@@ -3,9 +3,8 @@
   - don't drop gml support, preprocessing tools to convert gml->vtu are fine & welcome
   - transient Dirichlet/Neumann BCs from vtus
 - Nodal source terms (Direct bcs)!
-  - Nodal source terms work (https://github.com/ufz/ogs/pull/1977)
   - Areal options (see issue https://github.com/ufz/ogs/issues/1986)
-- Lower order output of p on quadratic nodes
+- Lower order output of p on quadratic nodes (see partial solution in LIE/HM https://github.com/ufz/ogs/pull/2015)
 - Staggered scheme for coupled THM proceses (WIP https://github.com/ufz/ogs/pull/1870)
 - time stepping based on number of (non-)linear iterations
 - Integration point data output (ProtoBuf) (https://github.com/ufz/ogs/issues/1660)
@@ -14,11 +13,10 @@
 - Extend element's normals to quadratic elements (WIP https://github.com/endJunction/ogs/tree/HigherOrderElementNormals)
 - Constraints btw DOFs/ periodic BCs /normal dspl. / functions on BCs
 
-- Process dependent boundary conditions (https://github.com/ufz/ogs/issues/1659)
+- Process dependent boundary conditions (https://github.com/ufz/ogs/issues/1659, See process specific implementation in https://github.com/ufz/ogs/pull/2052)
 - ProcessCoupling on boundaries
 
 - Phreeqc interface
-- ~~Watershed algorithm needed for fast neighbour search~~ Done https://github.com/ufz/ogs/pull/1904
 - FD nonlocal local asm tangent stiffness.
 - Example InSite Lib output along lines / time
 - Mass lumping
@@ -38,8 +36,6 @@
 
 - Definition and structure of curves feature request #1846 opened on Jun 20 by GZiefle 
 ￼- Output of variables over time at predefined points feature request #1841 opened on Jun 19 by GZiefle 
--￼ Add prj-file option vtk output mode feature request #1839 opened on Jun 16 by bilke 
-- Provide tolerances for each vtkdiff comparison feature request #1832 opened on Jun 9 by endJunction 
 - OpenMP-parallelized assembly feature request #1163 opened on Apr 25, 2016 by chleh  Blue Sky
 - Integration along Geometries feature request #924 opened on Dec 14, 2015 by chleh  Blue Sky
 
@@ -48,9 +44,7 @@
 - [ ] From #1340 by Norihiro: "`MatrixTranslatorGeneral::computeResidual()` calculates residual as `r = M du/dt + K u - b`. This assembly is setting `b`. At the end, the residual becomes `r = inner force - external force` and the sign of the residual is consistent with the Jacobian. I don't think current approach is easy to understand and it should be improved in the future."
 - [ ] It would be good to add make internal_pre_doc_qa_page to some of Jenkins' PR jobs in order to test the python and shell scripts? @endJunction. #1362  Linux-PRs maybe, or an extra job just for documentation, s.t. not to pollute the compilations.
 - [ ] MaterialID based mesh properties; see [endJunction/ogs/MaterialIdBasedMeshProperties](https://github.com/endJunction/ogs/tree/MaterialIdBasedMeshProperties) branch. with examples!
-- [ ] Weak process coupling (depends on Parameters)
 - [ ] Fluid property classes for permeability, different models of density and viscosity
-- [ ] Heat advection
 - [ ] A non-overlapping domain output (parallel vtk)
 - [ ] Mathematical expressions (muparser?) For special initial conditions. @chleh: muparser doesn't seem to support callable objects as custom functions, but exprtk does (example 5 on http://www.partow.net/programming/exprtk/).
 - [ ] MeshSubsets vs Element::active. Which one to keep, what are the problems being solved with this feature.
@@ -68,18 +62,15 @@
 
 (5) Misc. feature addition / deletion
 - [ ] add connectivity info to a DoF table. Currently we need to use both a mesh and a DoF table to get the information.
-- [ ] OpenMP for assembly #1163
 - [ ] Rework GEOObject, PointVec ... @TomFischer
 - [ ] Minimize usage of template techniques for better developer friendly API and shorter compiling time (To be specified. Removing some templates is already given above. ) #1137
 - [ ] Customize selection of libraries in cmake #1142
 - [ ] rename NumLib/ODESolver to NumLib/TimeIntegration.
 - [ ] clean up includes. @endJunction has some fancy tool for it. Maybe by that we already gain some compilation speed (at least if not building from scratch).
 - [ ] Pardiso linear solver (see issue #1175)
-- [ ] Rename Process to MonolithicProcess
 ## Documentation
 - [ ] Robin type boundary conditions @chleh 
 - [ ] Benchmark description for TES and Robin bcs @chleh
-- [ ] Write prj file parameter documentation
 
 ### DataExplorer
 
