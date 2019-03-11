@@ -1,11 +1,33 @@
 ### Features:
 
 #### New processes:
-* HeatTransportBHE Process, [#2271](https://github.com/ufz/ogs/pull/2271), [#2275](https://github.com/ufz/ogs/pull/2275)
+
+- HeatTransportBHE process. #2221, #2271, #2275
+- Staggered implementation of a thermo-mechanical with phasefield process. #2102
+- Richards mechanics process. #2189
 
 #### Other process' changes:
 
+- Several bug fixes for LIE/HM process including "fracture into matrix leak-off", Darcy velocity output in the fracture. #2129
+- Removed Neumann boundary condition for displacement jumps in LIE processes. #2153
+- Implementation of Python boundary conditions. #2170
+- A Jacobian tester: a process's Jacobian assembly can be compared to a numerical Jacobian (mostly for development. #2238
+
+
+##### Input and output
+
+- Improve output of nodal aperture and aperture vector in LIE/HM. #2050
+- Writing and reading of integration point data. Implemented sigma and epsilon output for some processes. #2071, #2203
+- Add output of nodal forces and hydraulic flow in mechanics and coupled mechanics processes, SD, HM, LIE/SD, LIE/HM. #2118
+- Add input of vtu-meshes for boundary conditions additionally to the gml input. This is later used by the heterogeneous parameters and source terms. #2140, #2141, #2156
+- Interpolated pressure (on higher order elements' nodes) output for Richards-mechanics and hydro-mechanics processes. #2228
+
 #### Material model changes:
+
+- New cohesive zone mode I fracture model for LIE processes. #2142, #2157
+- Add second derivatives of permeability functions in Richards flow. #2188
+- Different solid material models can now be defined on different materialIDs. #2216, #2262, #2270
+- Add MFront/TFEL solid constitutive relation support via. MFrontGenericInterfaceSupport library. #2259
 
 #### Testing and documentation:
 
@@ -14,12 +36,27 @@
 - Re-enabled code coverage reports (for the testrunner only) with Codecov, #2333, #2336
 - Jenkins shows nice summaries of compiler warnings, #2206
 - Added cppcheck, clang-tidy and include-what-you-use, #2078, #2328, #2377
-- Large tests are run on Jenkins upon master merge, #2056
+- Large tests are fixed and run on Jenkins upon master merge, #2056, #2155
 - Added check for header standalone compilation, can be enabled with 'OGS_CHECK_HEADER_COMPILATION=ON', #2043
+- Add `vtkdiff` test configuration to project files, s.t. the vtkdiff tests are performed after successful run comparing output to reference files. This possibility is also reflected in a new CMake function `OgsTest` as an alternative to the `AddTest`. #2255, #2257
 
-#### New tools & CLI usage:
+#### New tools and CLI usage:
 
-- `ogs --help` shows the given CMake options, #2210
+- `ogs --help` shows the given CMake options. #2210
+- Unify command line version info output. #2194
+
+- A new tool for construction of boundary meshes from bulk mesh and gml files: [`constructMeshesFromGeometry`](https://www.opengeosys.org/docs/tools/model-preparation/constructmeshesfromgeometry/). #2144
+- Rewrite partmesh tool and add partitioning of boundary meshes (or subdomains in general) according to the partition of the bulk mesh. #2159, #2178, #2195
+- A new tool helps with identification of boundary meshes (or any subdomains in general) in the bulk mesh. Performs geometrical tests and creates and verifies necessary `bulk_node_ids` and `bulk_element_ids` maps: [`identifySubdomains`](https://www.opengeosys.org/docs/tools/model-preparation/identifysubdomains/). #2227, #2252
+
+
+#### Other notable code changes
+
+- Extend Kelvin mapping functions and move implementation to MathLib. #2060, #2075, #2044
+- Port secondary variable extrapolation and output for PETSc builds. #2082
+- Separate monolithic ProcessLib into individual processes. Now it is possible to build ogs with selected processes only. This also improves linking times. #2017
+- Remove unused MeshSubsets class. #2135
+- Collect generic algorithms in single header file. #2161
 
 ### Infrastructure:
 
