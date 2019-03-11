@@ -44,6 +44,6 @@
 - CMake minimum version 3.10
 - Boost minimum version 1.66.0
 - Qt tested version 5.11.2
-- Removed writing of xsd header in XML files, #2198
 - VTK minimum version 8.1, #2158
-- Visual Studio minimum version 2017, 
+- Visual Studio minimum version 2017
+- Removed writing of xsd header in XML files, #2198
