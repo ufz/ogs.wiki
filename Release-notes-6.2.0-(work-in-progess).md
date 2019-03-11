@@ -5,6 +5,9 @@
 - HeatTransportBHE process. #2221, #2271, #2275
 - Staggered implementation of a thermo-mechanical with phasefield process. #2102
 - Richards mechanics process. #2189
+- Small deformation process with non-local integration of damage. #2294
+- Staggered implementation of phasefield process. #2052
+
 
 #### Other process' changes:
 
@@ -12,15 +15,21 @@
 - Removed Neumann boundary condition for displacement jumps in LIE processes. #2153
 - Implementation of Python boundary conditions. #2170
 - A Jacobian tester: a process's Jacobian assembly can be compared to a numerical Jacobian (mostly for development. #2238
-
+- Support for intersecting fractures (x-crossing and t-junction) in LIE/SD process. #2235, #2293
+- Add driver for iteration based time stepping algorithm. #2318
+- Add `setInitialConditions()` call to processes and local assemblers. #2334
+- Parameters now support space-dependent function input via exprtk library. #2325, #2339
+- Anisotropic tensors may now be given in given local coordinate system. #2370.
 
 ##### Input and output
 
 - Improve output of nodal aperture and aperture vector in LIE/HM. #2050
-- Writing and reading of integration point data. Implemented sigma and epsilon output for some processes. #2071, #2203
+- Writing and reading of integration point data. Implemented sigma and epsilon output for some processes. #2071, #2203, #2324
 - Add output of nodal forces and hydraulic flow in mechanics and coupled mechanics processes, SD, HM, LIE/SD, LIE/HM. #2118
 - Add input of vtu-meshes for boundary conditions additionally to the gml input. This is later used by the heterogeneous parameters and source terms. #2140, #2141, #2156
+- Parameters may now be explicitly defined on arbitrary subdomains. This merges the Heterogeneous Dirichlet and Neumann boundary conditions with their, previously only homogeneous, counterparts. #2376
 - Interpolated pressure (on higher order elements' nodes) output for Richards-mechanics and hydro-mechanics processes. #2228
+- Output of primary variables on arbitrary subdomains. #2372
 
 #### Material model changes:
 
@@ -28,6 +37,8 @@
 - Add second derivatives of permeability functions in Richards flow. #2188
 - Different solid material models can now be defined on different materialIDs. #2216, #2262, #2270
 - Add MFront/TFEL solid constitutive relation support via. MFrontGenericInterfaceSupport library. #2259
+- Infrastructure for multi-phase, multi-component material properties library. #2303
+- Non-constant density model implementation in HC process. #2200
 
 #### Testing and documentation:
 
@@ -57,6 +68,9 @@
 - Separate monolithic ProcessLib into individual processes. Now it is possible to build ogs with selected processes only. This also improves linking times. #2017
 - Remove unused MeshSubsets class. #2135
 - Collect generic algorithms in single header file. #2161
+- C++17 standard is enabled and is allowed in the production code (given the compiler support). #2298
+- Parameters are extracted in own library. #2413
+
 
 ### Infrastructure:
 
