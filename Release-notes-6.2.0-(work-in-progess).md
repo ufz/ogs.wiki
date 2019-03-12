@@ -64,11 +64,21 @@
 - `ogs --help` shows the given CMake options. #2210
 - Unify command line version info output. #2194
 
+- new utility TecPlotTools: splitting files containing multiple zones into seperate TecPlot files #2114
+- new utility TecPlot-Reader: converting TecPlot rasters into OGS meshes (one file per zone, containing all variables as scalar arrays) #2114
 - A new tool for construction of boundary meshes from bulk mesh and gml files: [`constructMeshesFromGeometry`](https://www.opengeosys.org/docs/tools/model-preparation/constructmeshesfromgeometry/). #2144
 - Rewrite partmesh tool and add partitioning of boundary meshes (or subdomains in general) according to the partition of the bulk mesh. #2159, #2178, #2195
 - A new tool helps with identification of boundary meshes (or any subdomains in general) in the bulk mesh. Performs geometrical tests and creates and verifies necessary `bulk_node_ids` and `bulk_element_ids` maps: [`identifySubdomains`](https://www.opengeosys.org/docs/tools/model-preparation/identifysubdomains/). #2227, #2252
+- new utility "Mesh2Raster": converts 2D OGS meshes into raster files of arbitrary pixel size, where node elevation is represented by pixel value #2367
 - GocadSGridReader tool reading the Gocad/SKUA stratigraphic grid format and writing the data in the vtu format #2316
 - Add new features to ExtractSurface tool. #2387, and #2401.
+- updated utility moveMeshNodes: algorithm for mesh on mesh mapping now calculates exact node elevation instead of using interpolation #2390
+
+- Data Explorer: Listing of source terms and boundary conditions in Data Explorer DataView (no visualisation yet) #2110
+- Data Explorer: Mesh element removal can now remove elements based on value ranges of arbitrary scalar arrays (currently only int- and double arrays are supported) #2115
+- Data Explorer: added custom VTK filter to represent raster data as point clouds #2121
+- Data Explorer: geometrical points can now be converted into station points #2369
+- Data Explorer: fixed issue with geometrical surfaces not being loaded correctly #2388
 
 #### Other notable code changes
 
