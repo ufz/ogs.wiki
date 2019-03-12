@@ -7,7 +7,8 @@
 - Richards mechanics process. #2189
 - Small deformation process with non-local integration of damage. #2294
 - Staggered implementation of phasefield process. #2052
-
+- ComponentTransport process in revised formulation. #2200.
+- Multi-component transport process. #2304.
 
 #### Other process' changes:
 
