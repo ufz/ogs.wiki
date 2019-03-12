@@ -20,6 +20,13 @@
 - Add `setInitialConditions()` call to processes and local assemblers. #2334
 - Parameters now support space-dependent function input via exprtk library. #2325, #2339
 - Anisotropic tensors may now be given in given local coordinate system. #2370.
+- Use parameter for the nodal source term. #2061.
+- BoundaryElementSearch: Return bulk element id and bulk element face id. #2125.
+- Enable surface flux calculation for HT process. #2132.
+- Implementation of constraint boundary conditions. #2145.
+- Volumetric source terms implementation. #2220, #2234, #2241, and #2261.
+- Enable surface flux calculation for component transport process. #2168.
+- Calculate and output specific flux. #2411.
 
 ##### Input and output
 
@@ -29,7 +36,7 @@
 - Add input of vtu-meshes for boundary conditions additionally to the gml input. This is later used by the heterogeneous parameters and source terms. #2140, #2141, #2156
 - Parameters may now be explicitly defined on arbitrary subdomains. This merges the Heterogeneous Dirichlet and Neumann boundary conditions with their, previously only homogeneous, counterparts. #2376
 - Interpolated pressure (on higher order elements' nodes) output for Richards-mechanics and hydro-mechanics processes. #2228
-- Output of primary variables on arbitrary subdomains. #2372
+- Output of primary variables on arbitrary subdomains. #2372, and #2299.
 
 #### Material model changes:
 
@@ -59,7 +66,8 @@
 - A new tool for construction of boundary meshes from bulk mesh and gml files: [`constructMeshesFromGeometry`](https://www.opengeosys.org/docs/tools/model-preparation/constructmeshesfromgeometry/). #2144
 - Rewrite partmesh tool and add partitioning of boundary meshes (or subdomains in general) according to the partition of the bulk mesh. #2159, #2178, #2195
 - A new tool helps with identification of boundary meshes (or any subdomains in general) in the bulk mesh. Performs geometrical tests and creates and verifies necessary `bulk_node_ids` and `bulk_element_ids` maps: [`identifySubdomains`](https://www.opengeosys.org/docs/tools/model-preparation/identifysubdomains/). #2227, #2252
-
+- GocadSGridReader tool reading the Gocad/SKUA stratigraphic grid format and writing the data in the vtu format #2316
+- Add new features to ExtractSurface tool. #2387, and #2401.
 
 #### Other notable code changes
 
