@@ -11,48 +11,56 @@
 - Multi-component transport process. #2304.
 
 #### Other process' changes:
-
+- Fixed the calculation of the Darcy velocity in staggered TH. #2127.
 - Several bug fixes for LIE/HM process including "fracture into matrix leak-off", Darcy velocity output in the fracture. #2129
-- Removed Neumann boundary condition for displacement jumps in LIE processes. #2153
-- Implementation of Python boundary conditions. #2170
 - A Jacobian tester: a process's Jacobian assembly can be compared to a numerical Jacobian (mostly for development. #2238
 - Support for intersecting fractures (x-crossing and t-junction) in LIE/SD process. #2235, #2293
-- Add driver for iteration based time stepping algorithm. #2318
 - Add `setInitialConditions()` call to processes and local assemblers. #2334
-- Parameters now support space-dependent function input via exprtk library. #2325, #2339
-- Anisotropic tensors may now be given in given local coordinate system. #2370.
-- Use parameter for the nodal source term. #2061.
-- BoundaryElementSearch: Return bulk element id and bulk element face id. #2125.
-- Enable surface flux calculation for HT process. #2132.
-- Implementation of constraint boundary conditions. #2145.
-- Volumetric source terms implementation. #2220, #2234, #2241, and #2261.
-- Enable surface flux calculation for component transport process. #2168.
-- Calculate and output specific flux. #2411.
-- Some improvement in SolidModels. #2160.
+
+##### Numerics
 - Subdomain deactivation within time intervals. #2297.
 - Staggered scheme for coupled processes with different orders of elements. #2016.
+- Add driver for iteration based time stepping algorithm. #2318
+
+##### Boundary condition
+
+- BoundaryElementSearch: Return bulk element id and bulk element face id. #2125.
+- Implementation of constraint boundary conditions. #2145.
+- Removed Neumann boundary condition for displacement jumps in LIE processes. #2153
+- Implementation of Python boundary conditions. #2170
 - Dirichlet boundary condition within a time interval. #2272.
-- Specific times in output. #2079.
-- BGRa creep model. #2167.
-- [VTU] Fixed pvd output #2036
+
+##### Source term
+
+- Volumetric source terms implementation. #2220, #2234, #2241, and #2261.
+
 ##### Input and output
 
 - Improve output of nodal aperture and aperture vector in LIE/HM. #2050
 - Writing and reading of integration point data. Implemented sigma and epsilon output for some processes. #2071, #2203, #2324
+- Specific times in output. #2079.
 - Add output of nodal forces and hydraulic flow in mechanics and coupled mechanics processes, SD, HM, LIE/SD, LIE/HM. #2118
 - Add input of vtu-meshes for boundary conditions additionally to the gml input. This is later used by the heterogeneous parameters and source terms. #2140, #2141, #2156
 - Parameters may now be explicitly defined on arbitrary subdomains. This merges the Heterogeneous Dirichlet and Neumann boundary conditions with their, previously only homogeneous, counterparts. #2376
 - Interpolated pressure (on higher order elements' nodes) output for Richards-mechanics and hydro-mechanics processes. #2228
 - Output of primary variables on arbitrary subdomains. #2372, and #2299.
+- Enable surface flux calculation for HT process. #2132.
+- [VTU] Fixed pvd output #2036
+- Enable surface flux calculation for component transport process. #2168.
+- Calculate and output specific flux. #2411.
+- Parameters now support space-dependent function input via exprtk library. #2325, #2339
+- Use parameter for the nodal source term. #2061.
 
 #### Material model changes:
-
+- Some improvement in SolidModels. #2160.
 - New cohesive zone mode I fracture model for LIE processes. #2142, #2157
+- BGRa creep model. #2167.
 - Add second derivatives of permeability functions in Richards flow. #2188
 - Different solid material models can now be defined on different materialIDs. #2216, #2262, #2270
 - Add MFront/TFEL solid constitutive relation support via. MFrontGenericInterfaceSupport library. #2259
 - Infrastructure for multi-phase, multi-component material properties library. #2303
 - Non-constant density model implementation in HC process. #2200
+- Anisotropic tensors may now be given in given local coordinate system. #2370.
 
 #### Testing and documentation:
 
