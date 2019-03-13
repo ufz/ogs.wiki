@@ -2,7 +2,7 @@
 
 ### New processes
 
-- HeatTransportBHE process supporting 1U, CXAa, and CXC BHE types. #2221, #2271, #2275
+- HeatTransportBHE process supporting 1U, CXA, and CXC BHE types. #2221, #2271, #2332, #2275
 - Staggered implementation of a thermo-mechanical with phasefield process. #2102
 - Richards mechanics process. #2189
 - Small deformation process with non-local integration of damage. #2294
