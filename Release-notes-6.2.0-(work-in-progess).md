@@ -28,7 +28,13 @@
 - Volumetric source terms implementation. #2220, #2234, #2241, and #2261.
 - Enable surface flux calculation for component transport process. #2168.
 - Calculate and output specific flux. #2411.
-
+- Some improvement in SolidModels. #2160.
+- Subdomain deactivation within time intervals. #2297.
+- Staggered scheme for coupled processes with different orders of elements. #2016.
+- Dirichlet boundary condition within a time interval. #2272.
+- Specific times in output. #2079.
+- BGRa creep model. #2167.
+- [VTU] Fixed pvd output #2036
 ##### Input and output
 
 - Improve output of nodal aperture and aperture vector in LIE/HM. #2050
