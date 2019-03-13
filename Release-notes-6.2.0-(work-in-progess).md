@@ -33,6 +33,7 @@
 
 ##### Source term
 
+- Use parameter for the nodal source term. #2061.
 - Volumetric source terms implementation. #2220, #2234, #2241, and #2261.
 
 ##### Input and output
@@ -50,7 +51,6 @@
 - Enable surface flux calculation for component transport process. #2168.
 - Calculate and output specific flux. #2411.
 - Parameters now support space-dependent function input via exprtk library. #2325, #2339
-- Use parameter for the nodal source term. #2061.
 
 #### Material model changes:
 - Some improvement in SolidModels. #2160.
