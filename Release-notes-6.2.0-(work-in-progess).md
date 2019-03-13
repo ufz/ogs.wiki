@@ -19,8 +19,8 @@
 - Fixed the calculation of the Darcy velocity in staggered TH. #2127.
 
 ##### Numerics
-- Subdomain deactivation within time intervals. #2297.
 - Staggered scheme for coupled processes with different orders of elements. #2016.
+- Subdomain deactivation within time intervals. #2297.
 - Add driver for iteration based time stepping algorithm. #2318
 
 ##### Boundary condition
