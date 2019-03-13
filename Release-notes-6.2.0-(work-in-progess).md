@@ -16,6 +16,7 @@
 - A Jacobian tester: a process's Jacobian assembly can be compared to a numerical Jacobian (mostly for development. #2238
 - Support for intersecting fractures (x-crossing and t-junction) in LIE/SD process. #2235, #2293
 - Add `setInitialConditions()` call to processes and local assemblers. #2334
+- Fixed the calculation of the Darcy velocity in staggered TH. #2127.
 
 ##### Numerics
 - Subdomain deactivation within time intervals. #2297.
