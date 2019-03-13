@@ -1,6 +1,6 @@
-### Features
+## Features
 
-#### New processes
+### New processes
 
 - HeatTransportBHE process supporting 1U, CXAa, and CXC BHE types. #2221, #2271, #2275
 - Staggered implementation of a thermo-mechanical with phasefield process. #2102
@@ -10,7 +10,7 @@
 - ComponentTransport process in revised formulation. #2200
 - Multi-component transport process. #2304
 
-#### Other process' changes
+### Other process' changes
 
 - A Jacobian tester: a process's Jacobian assembly can be compared to a numerical Jacobian (mostly for development. #2238
 - Add `setInitialConditions()` call to processes and local assemblers. #2334
@@ -18,13 +18,13 @@
 - Support for intersecting fractures (x-crossing and t-junction) in LIE/SD process. #2235, #2293
 - Fixed the calculation of the Darcy velocity in staggered TH. #2127
 
-##### Numerics
+#### Numerics
 
 - Staggered scheme for coupled processes with different orders of elements. #2016
 - Subdomain deactivation within time intervals. #2297
 - Add a driver for an iteration based time stepping algorithm. #2318
 
-##### Boundary condition
+#### Boundary condition
 
 - Implementation of Python boundary conditions. #2170
 - Implementation of constraint boundary conditions. #2145
@@ -32,12 +32,12 @@
 - BoundaryElementSearch: Return bulk element id and bulk element face id. #2125
 - Removed Neumann boundary condition for displacement jumps in LIE processes. #2153
 
-##### Source term
+#### Source term
 
 - Use parameter for source terms. #2061
 - Volumetric source terms implementation. #2220, #2234, #2241, #2261
 
-##### Input and output
+#### Input and output
 
 - Writing and reading of integration point data. Implemented sigma and epsilon output for some processes. #2071, #2203, #2324
 - Add input of vtu-meshes for boundary conditions additionally to the gml input. This is later used by the heterogeneous parameters and source terms. #2140, #2141, #2156
@@ -53,7 +53,7 @@
 - Enable surface flux calculation for HT process. #2132
 - Fixed pvd output. #2036
 
-#### Material model changes
+### Material model changes
 
 - BGRa creep model. #2167
 - New cohesive zone mode I fracture model for LIE processes. #2142, #2157
@@ -65,7 +65,7 @@
 - Different solid material models can now be defined on different materialIDs. #2216, #2262, #2270
 - Move solid constitutive relation creation in single place. #2160
 
-#### Testing and documentation
+### Testing and documentation
 
 - Migrated Appveyor tests to [Azure Pipelines](https://dev.azure.com/ogsci/ogs/_build). #2342
 - Added cppcheck, clang-tidy and include-what-you-use. #2078, #2328, #2377
@@ -76,7 +76,7 @@
 - Commits containing `[ci skip]` in the commit message do not trigger a Jenkins build.
 - Add `vtkdiff` test configuration to project files, s.t. the vtkdiff tests are performed after successful run comparing output to reference files. This possibility is also reflected in a new CMake function `OgsTest` as an alternative to the `AddTest`. #2255, #2257
 
-#### New tools
+### New tools
 
 - `TecPlotTools`: splitting files containing multiple zones into seperate TecPlot files. #2114
 - `TecPlot-Reader`: converting TecPlot rasters into OGS meshes (one file per zone, containing all variables as scalar arrays). #2114
@@ -85,7 +85,7 @@
 - `Mesh2Raster`: converts 2D OGS meshes into raster files of arbitrary pixel size, where node elevation is represented by pixel value. #2367
 - `GocadSGridReader` tool reading the Gocad/SKUA stratigraphic grid format and writing the data in the vtu format. #2316
 
-#### New tools and CLI usage
+### New tools and CLI usage
 
 - `ogs --help` shows the given CMake options. #2210
 - Unify command line version info output. #2194
@@ -93,7 +93,7 @@
 - Add new features to `ExtractSurface` tool. #2387, #2401
 - updated utility `moveMeshNodes`: algorithm for mesh on mesh mapping now calculates exact node elevation instead of using interpolation. #2390
 
-#### Data Explorer
+### Data Explorer
 
 - Listing of source terms and boundary conditions in Data Explorer DataView (no visualisation yet). #2110
 - Mesh element removal can now remove elements based on value ranges of arbitrary scalar arrays (currently only int- and double arrays are supported). #2115
@@ -101,7 +101,7 @@
 - geometrical points can now be converted into station points. #2369
 - fixed issue with geometrical surfaces not being loaded correctly. #2388
 
-#### Other notable code changes
+### Other notable code changes
 
 - C++17 standard is enabled and is allowed in the production code (given the compiler support). #2298
 - Separate monolithic ProcessLib into individual processes. Now it is possible to build ogs with selected processes only. This also improves linking times. #2017
@@ -112,7 +112,7 @@
 - Remove unused MeshSubsets class. #2135
 - Removed writing of xsd header in XML files, #2198
 
-### Infrastructure
+## Infrastructure
 
 - Migrated LFS storage from GitLab to [Artifactory](https://ogs.jfrog.io/ogs). #2359
 - Optimized ctest runtime by starting long-running benchmarks first. #2310
@@ -121,7 +121,7 @@
 - Migrated opengeosys.org to a static site generator ([Hugo](https://gohugo.io)) unifying documentation and general OGS info. #2088, #2095, #2123
 - Speed-up CMake run time. #2072, #2392
 
-#### CMake options changes
+### CMake options changes
 
 - `OGS_USE_PYTHON` enables Python BCs. #2170
 - `OGS_BUILD_TESTS` was renamed to `BUILD_TESTING`. #2350
@@ -129,7 +129,7 @@
 - Added `OGS_BUILD_PROCESSES` for `;`-separated list of processes to build. #2233
 - `OGS_USE_CONAN=ON` is now the default when `conan` was found. #2207
 
-#### Version info
+### Version info
 
 - CMake minimum version 3.10
 - Visual Studio minimum (and tested) version 2017
