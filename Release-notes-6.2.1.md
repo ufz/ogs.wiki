@@ -1,0 +1,35 @@
+To be released August 2019.
+
+# Roadmap
+
+# Features
+
+### New processes
+
+### Other process' changes
+
+#### Numerics
+
+#### Boundary condition
+
+#### Source term
+
+#### Input and output
+
+### Material models
+
+### Testing and documentation
+
+### New tools
+
+### New tools and CLI usage
+
+### Data Explorer
+
+### Other notable code changes
+
+## Infrastructure
+
+### CMake options changes
+
+### Version info
