@@ -26,6 +26,8 @@ To be released August 2019.
 
 ### Data Explorer
 
+* Mesh to shape export is now writing all cell-based scalar arrays to the DBF-file
+
 ### Other notable code changes
 
 ## Infrastructure
