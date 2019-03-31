@@ -6,6 +6,8 @@ To be released August 2019.
 
 ### New processes
 
+- A thermo-hydro-mechanical (THM) process, monolithic implementation for Newton non-linear solver. #2446
+
 ### Other process' changes
 
 #### Numerics
