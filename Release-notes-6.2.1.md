@@ -20,6 +20,8 @@ To be released August 2019.
 
 ### Material models
 
+- Orthotropic elasticity model. #2428
+
 ### Testing and documentation
 
 ### New tools
