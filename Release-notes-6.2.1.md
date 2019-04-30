@@ -28,6 +28,8 @@ To be released August 2019.
 
 ### New tools and CLI usage
 
+* Add switch multiple-nodes-allowed to tool constructMeshesFromGeometry, #2459
+
 ### Data Explorer
 
 * Mesh to shape export is now writing all cell-based scalar arrays to the DBF-file, #2436
