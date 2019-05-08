@@ -29,6 +29,7 @@ To be released August 2019.
 ### New tools and CLI usage
 
 * Add switch multiple-nodes-allowed to tool constructMeshesFromGeometry, #2459
+* Add option to vtkdiff tool to compare meshes using absolute tolerances and connectivity, #2485
 
 ### Data Explorer
 
