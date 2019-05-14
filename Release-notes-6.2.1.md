@@ -31,11 +31,13 @@ To be released August 2019.
 
 * Add switch multiple-nodes-allowed to tool constructMeshesFromGeometry, #2459
 * Add option to vtkdiff tool to compare meshes using absolute tolerances and connectivity, #2485
+* Scalar arrays are copied when using the ExtractSurface-tool, #2492
 
 ### Data Explorer
 
 * Mesh to shape export is now writing all cell-based scalar arrays to the DBF-file, #2436
 * Added support of world files to georeference arbitrary raster files, #2460
+* Scalar arrays are copied when extracting mesh surfaces, #2492
 
 ### Other notable code changes
 
