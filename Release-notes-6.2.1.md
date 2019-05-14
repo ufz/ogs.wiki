@@ -43,6 +43,10 @@ To be released August 2019.
 
 ## Infrastructure
 
+### Jenkins
+
+- Updated Docker base images to Ubuntu 18.04, #2493
+
 ### CMake options changes
 
 ### Version info
