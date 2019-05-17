@@ -46,6 +46,7 @@ To be released August 2019.
 ### Jenkins
 
 - Updated Docker base images to Ubuntu 18.04, #2493
+- Migrated from envinf1 to frontend2, #2440
 
 ### CMake options changes
 
