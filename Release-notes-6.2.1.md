@@ -9,6 +9,7 @@ To be released August 2019.
 - A thermo-hydro-mechanical (THM) process, monolithic implementation for Newton non-linear solver. #2446
 
 ### Other process' changes
+- Non-equilibrium initial state in the small deformation process. #2501
 
 #### Numerics
 
