@@ -10,6 +10,7 @@ To be released August 2019.
 
 ### Other process' changes
 - Non-equilibrium initial state in the small deformation process. #2501
+- Fix velocity output in HM. #2507
 
 #### Numerics
 
