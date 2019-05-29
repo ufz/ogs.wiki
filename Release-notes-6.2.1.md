@@ -52,4 +52,8 @@ To be released August 2019.
 
 ### CMake options changes
 
+### Web / Docs
+
+- Added embedded screen recordings with https://asciinema.org, #2510
+
 ### Version info
