@@ -15,3 +15,17 @@ This gives a set of suggestions.
 If you want the suggestion to be applied add the `-fix -format-style=file` to the above command line.
 
 See `clang-tidy -list-checks` (and other documentation) for the available checks.
+
+
+***
+
+There is also a python wrapper for clang-tidy:
+
+```sh
+run-clang-tidy.py -checks='-*,*' \
+    -p path/to/compile_commands.json/ \
+    -header-filter 'ProcessLib/LIE/HydroMechanics/*' \
+     ProcessLib/LIE/HydroMechanics/
+```
+
+If you want the suggestion to be applied add the `-fix -format -style file` to the above command line.
