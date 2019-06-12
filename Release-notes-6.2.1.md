@@ -7,10 +7,10 @@ To be released August 2019.
 ### New processes
 
 - A thermo-hydro-mechanical (THM) process, monolithic implementation for Newton non-linear solver. #2446
-- A reactive transport process, integrated IPhreeqc Module 3.5.0 for reactive transport modeling. #2494
 
 ### Other process' changes
 - Non-equilibrium initial state in the small deformation process. #2501
+- A reactive transport process, integrated IPhreeqc Module 3.5.0 for reactive transport modeling. #2494, #2512
 - Fix velocity output in HM. #2507
 
 #### Numerics
