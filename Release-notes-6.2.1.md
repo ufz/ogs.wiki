@@ -44,6 +44,8 @@ To be released August 2019.
 
 ### Other notable code changes
 
+ * Conversion to linear mesh is now independent of node numbering. #2519
+
 ## Infrastructure
 
 ### Jenkins
