@@ -12,7 +12,8 @@ To be released August 2019.
 - Non-equilibrium initial state in the small deformation process. #2501
 - A reactive transport process, integrated IPhreeqc Module 3.5.0 for reactive transport modeling. #2494, #2512
 - Fix velocity output in HM. #2507
- - Store process' names in the Process class instead of an outside map. #2534
+- Store process' names in the Process class instead of an outside map. #2534
+- Generalize permeability models for the fracture flow in LIE/HM. #2542
 
 #### Numerics
 
