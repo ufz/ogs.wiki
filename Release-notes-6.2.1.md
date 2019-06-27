@@ -13,7 +13,9 @@ To be released August 2019.
 - A reactive transport process, integrated IPhreeqc Module 3.5.0 for reactive transport modeling. #2494, #2512
 - Fix velocity output in HM. #2507
 - Store process' names in the Process class instead of an outside map. #2534
-- Generalize permeability models for the fracture flow in LIE/HM. #2542
+- Generalize permeability models for the fracture flow in LIE/HM:
+  - CubicLaw (just generalization). #2542
+  - ConstantPermeability. #2543
 
 #### Numerics
 
