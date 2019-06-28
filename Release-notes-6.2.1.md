@@ -30,9 +30,15 @@ To be released August 2019.
 
 - Orthotropic elasticity model. #2428
 
+### File I/O
+
+* Gocad TSurface reader has been added #2547
+
 ### Testing and documentation
 
 ### New tools
+
+* GocadTSurfaceReader command line utility #2547
 
 ### New tools and CLI usage
 
@@ -45,6 +51,7 @@ To be released August 2019.
 * Mesh to shape export is now writing all cell-based scalar arrays to the DBF-file, #2436
 * Added support of world files to georeference arbitrary raster files, #2460
 * Scalar arrays are copied when extracting mesh surfaces, #2492
+* Gocad TSurfaces can be imported into Data Explorer #2547
 
 ### Other notable code changes
 
