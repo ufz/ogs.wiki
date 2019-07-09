@@ -61,6 +61,7 @@ To be released August 2019.
 
 ### Jenkins
 
+- Reordered Jenkins pipeline for better concurrency, #2560
 - Updated Docker base images to Ubuntu 18.04, #2493
 - Migrated from envinf1 to frontend2, #2440
 
