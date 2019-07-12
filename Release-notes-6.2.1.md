@@ -29,6 +29,7 @@ To be released August 2019.
 ### Material models
 
 - Orthotropic elasticity model. #2428
+- Dupuit permeability relation. #2330
 
 ### File I/O
 
