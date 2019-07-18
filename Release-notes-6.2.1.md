@@ -25,6 +25,7 @@ To be released August 2019.
 
 #### Input and output
 - HT process: Use MaterialPropertyLibrary for solid phase properties, too. This makes it necessary to changed the project files. #2487
+- Reactive transport process: Output time-series amounts of kinetic reactants and equilibrium phases defined under the subtree of chemical system. #2564
 
 ### Material models
 
