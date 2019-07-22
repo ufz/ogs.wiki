@@ -71,6 +71,8 @@ To be released August 2019.
 
 ### CMake options changes
 
+- Added option `OGS_CONAN_BUILD_TYPE` to overwrite Conan build type, #2577
+
 ### Web / Docs
 
 - Added embedded screen recordings with https://asciinema.org, #2510
