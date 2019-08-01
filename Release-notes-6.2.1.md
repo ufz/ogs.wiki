@@ -35,12 +35,13 @@ To be released August 2019.
 ### File I/O
 
 * Gocad TSurface reader has been added #2547
+* Gocad PLine reader has been added #2586
 
 ### Testing and documentation
 
 ### New tools
 
-* GocadTSurfaceReader command line utility #2547
+* GocadTSurfaceReader command line utility #2547/#2586
 
 ### New tools and CLI usage
 
@@ -54,6 +55,7 @@ To be released August 2019.
 * Added support of world files to georeference arbitrary raster files, #2460
 * Scalar arrays are copied when extracting mesh surfaces, #2492
 * Gocad TSurfaces can be imported into Data Explorer #2547
+* Gocad PLines can be imported into Data Explorer #2586
 
 ### Other notable code changes
 
