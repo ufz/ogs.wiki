@@ -19,6 +19,9 @@ To be released August 2019.
 
 #### Numerics
 
+#### Parameter
+- new TimeDependentHeterogeneousParameter. #2588 Feature can be used for time dependent heterogeneous boundary condition or source term specification
+
 #### Boundary condition
 
 #### Source term
