@@ -16,6 +16,7 @@ To be released August 2019.
 - Generalize permeability models for the fracture flow in LIE/HM:
   - CubicLaw (just generalization). #2542
   - ConstantPermeability. #2543
+- Add simple mass lumping to the RichardsMechanics. #2590
 
 #### Numerics
 
