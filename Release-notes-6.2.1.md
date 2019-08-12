@@ -66,6 +66,10 @@ To be released August 2019.
 
  * Conversion to linear mesh is now independent of node numbering. #2519
 
+## Development workflows
+
+- Added git hooks via [pre-commit](https://pre-commit.com/). See [docs/devguide/getting-started/get-the-source-code/](https://www.opengeosys.org/docs/devguide/getting-started/get-the-source-code/) for installation instructions, #2599
+
 ## Infrastructure
 
 ### Jenkins
@@ -86,3 +90,6 @@ To be released August 2019.
 - Added embedded screen recordings with https://asciinema.org, #2510
 
 ### Version info
+
+- CMake minimum 3.12
+- VTK minimum 8.2
