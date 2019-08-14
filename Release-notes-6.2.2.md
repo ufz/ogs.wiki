@@ -18,6 +18,8 @@
 
 ### File I/O
 
+ - A no longer used `RapidStnInterface` for `stn` files is dropped. The used `XmlStnInterface` remains. #2609
+
 ### Testing and documentation
 
 ### New tools
