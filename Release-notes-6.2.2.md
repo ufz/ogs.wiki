@@ -4,6 +4,8 @@
 
 ### Other process' changes
 
+ - Replaced the material parameters of ThermoHydroMechanicsProcess with MPL.
+
 #### Numerics
 
 #### Parameter
