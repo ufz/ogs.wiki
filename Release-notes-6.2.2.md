@@ -4,7 +4,7 @@
 
 ### Other process' changes
 
- - Replaced the material parameters of ThermoHydroMechanicsProcess with MPL.
+ - Replaced the material parameters of ThermoHydroMechanicsProcess with MPL ([PR #2614](https://github.com/ufz/ogs/pull/2614)).
 
 #### Numerics
 
