@@ -17,6 +17,7 @@
 #### Input and output
 
 ### Material models
+  - New ParameterProperty can be used for heterogeneous spatial distributed MPL properties. [PR #2609](https://github.com/ufz/ogs/pull/2616).
 
 ### File I/O
 
