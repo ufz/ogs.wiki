@@ -35,6 +35,7 @@
 ### Other notable code changes
 
 ## Infrastructure
+ - Update tetgen to version 1.5.1 released on 18. of August 2018. #2618
 
 ### Jenkins
 
