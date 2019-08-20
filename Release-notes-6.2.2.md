@@ -27,6 +27,7 @@
 ### Testing and documentation
 
 ### New tools
+- command line utility to interpolate equidistant raster files between two boundary rasters (for vertical refinement of subsurface layers)
 
 ### New tools and CLI usage
 
