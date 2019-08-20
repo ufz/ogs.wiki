@@ -45,5 +45,8 @@
 
 ### Web / Docs
 
+- Added links to latest benchmark pages to homepage, added sticky navigation. #2620
 
 ### Version info
+
+- Hugo 0.57 (for website generation), #2620
