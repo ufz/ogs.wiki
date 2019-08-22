@@ -27,7 +27,8 @@
 ### Testing and documentation
 
 ### New tools
-- command line utility to interpolate equidistant raster files between two boundary rasters (for vertical refinement of subsurface layers)
+- command line utility to interpolate equidistant raster files between two boundary rasters (for vertical refinement of subsurface layers) #2621
+- command line utility to convert 2D meshes into ESRI shape files #2627
 
 ### New tools and CLI usage
 
