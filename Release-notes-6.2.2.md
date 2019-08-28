@@ -7,6 +7,8 @@
  - Replaced the material parameters of ThermoHydroMechanicsProcess with MPL ([PR #2614](https://github.com/ufz/ogs/pull/2614)).
 
 #### Numerics
+ - Generalized implementation for specification of the non-equilibrium initial states. #2633
+ - Explicit tag to set initial stresses in `SmallDeformation` and `ThermoMechancis` processes. #2633
 
 #### Parameter
 
