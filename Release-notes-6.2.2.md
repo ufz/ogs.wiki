@@ -19,7 +19,8 @@
 #### Input and output
 
 ### Material models
-  - New ParameterProperty can be used for heterogeneous spatial distributed MPL properties. [PR #2609](https://github.com/ufz/ogs/pull/2616).
+ - New ParameterProperty can be used for heterogeneous spatial distributed MPL properties. [PR #2609](https://github.com/ufz/ogs/pull/2616).
+ - Include MFrontGenericInterface as submodule and update to version tfel-3.2.1. #2631
 
 ### File I/O
 
