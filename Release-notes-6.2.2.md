@@ -4,7 +4,7 @@
 
 ### Other process' changes
 
- - Replaced the material parameters of ThermoHydroMechanicsProcess with MPL ([PR #2614](https://github.com/ufz/ogs/pull/2614)).
+ - Replaced the material parameters of ThermoHydroMechanicsProcess with MPL. #2614
  - Explicit tag to set initial stresses in `SmallDeformation` and `ThermoMechancis` processes. #2633
 
 #### Numerics
@@ -19,19 +19,18 @@
 #### Input and output
 
 ### Material models
- - New ParameterProperty can be used for heterogeneous spatial distributed MPL properties. [PR #2609](https://github.com/ufz/ogs/pull/2616).
+ - New ParameterProperty can be used for heterogeneous spatial distributed MPL properties. #2616
  - Include MFrontGenericInterface as submodule and update to version tfel-3.2.1. #2631
 
 ### File I/O
 
- - A no longer used `RapidStnInterface` for `stn` files is dropped. The used `XmlStnInterface` remains. 
- [PR #2609](https://github.com/ufz/ogs/pull/2609).
+ - A no longer used `RapidStnInterface` for `stn` files is dropped. The used `XmlStnInterface` remains. #2609
 
 ### Testing and documentation
 
 ### New tools
-- command line utility to interpolate equidistant raster files between two boundary rasters (for vertical refinement of subsurface layers) #2621
-- command line utility to convert 2D meshes into ESRI shape files #2627
+- command line utility to interpolate equidistant raster files between two boundary rasters (for vertical refinement of subsurface layers). #2621
+- command line utility to convert 2D meshes into ESRI shape files. #2627
 
 ### New tools and CLI usage
 
@@ -39,7 +38,7 @@
 
 ### Other notable code changes
 
-- Split BuildInfo from BaseLib into separate libs to reduce re-linking after changes in the info variables, #2625
+- Split BuildInfo from BaseLib into separate libs to reduce re-linking after changes in the info variables. #2625
 
 ## Infrastructure
  - Update tetgen to version 1.5.1 released on 18. of August 2018. #2618
@@ -56,4 +55,4 @@
 
 ### Version info
 
-- Hugo 0.57 (for website generation), #2620
+- Hugo 0.57 (for website generation). #2620
