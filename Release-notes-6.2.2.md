@@ -5,7 +5,7 @@
 ### Other process' changes
 
  - Replaced the material parameters of ThermoHydroMechanicsProcess with MPL. #2614
- - Explicit tag to set initial stresses in `SmallDeformation` and `ThermoMechancis` processes. #2633
+ - Explicit tag to set initial stresses in `SmallDeformation`, `ThermoMechancis`, `HydroMechanics`, and `RichardsMechanics` processes. #2635
 
 #### Numerics
  - Generalized implementation for specification of the non-equilibrium initial states. #2633
