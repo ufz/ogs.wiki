@@ -47,6 +47,7 @@
 ### Jenkins
 
 - Builds Singularity container with OGS compiled for different MPI versions on master, #2628
+- Run benchmarks in Singularity container, #2648
 
 
 ### CMake options changes
