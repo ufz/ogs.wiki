@@ -6,6 +6,7 @@
 
  - Replaced the material parameters of ThermoHydroMechanicsProcess with MPL. #2614
  - Explicit tag to set initial stresses in `SmallDeformation`, `ThermoMechancis`, `HydroMechanics`, and `RichardsMechanics` processes. #2635
+ - Invoke material parameters that are associated with component transport process from MPL. #2646
 
 #### Numerics
  - Generalized implementation for specification of the non-equilibrium initial states. #2633
