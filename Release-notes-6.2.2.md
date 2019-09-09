@@ -25,6 +25,7 @@
  - Include MFrontGenericInterface as submodule and update to version tfel-3.2.1. #2631
  - Add Mohr-Coulomb-Abbo-Sloan (and its orthotropic version) to MFront material models. #2634
  - Extend `LinearProperty` for linear dependency upon multiple dependent variables. #2649
+ - New `IdealGasLaw` MPL property for pure phases consisting of ideal gases. #2651
 
 ### File I/O
 
