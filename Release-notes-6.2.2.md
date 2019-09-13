@@ -11,6 +11,7 @@
 
 #### Numerics
  - Generalized implementation for specification of the non-equilibrium initial states. #2633
+ - Bulk element point mapping for tetrahedrons added. #2662
 
 #### Parameter
 
