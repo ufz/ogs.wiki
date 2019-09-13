@@ -4,6 +4,7 @@
 
 ### Other process' changes
 
+ - Tag to fix amount of a KineticReactant in ChemistryLib. #2638
  - Replaced the material parameters of ThermoHydroMechanicsProcess with MPL. #2614
  - Explicit tag to set initial stresses in `SmallDeformation`, `ThermoMechancis`, `HydroMechanics`, and `RichardsMechanics` processes. #2635
  - Invoke material parameters that are associated with `component transport process` from MPL. #2646
