@@ -9,6 +9,7 @@
  - Explicit tag to set initial stresses in `SmallDeformation`, `ThermoMechancis`, `HydroMechanics`, and `RichardsMechanics` processes. #2635
  - Invoke material parameters that are associated with `component transport process` from MPL. #2646
  - Integrated another Phreeqc interface using direct memory access approach for reactive transport modeling. #2640 
+ - Replaced the specific material properties of TwoPhaseFlowWithPP with generalized MPL. #2644
 
 #### Numerics
  - Generalized implementation for specification of the non-equilibrium initial states. #2633
