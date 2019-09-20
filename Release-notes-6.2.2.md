@@ -10,6 +10,7 @@
  - Invoke material parameters that are associated with `component transport process` from MPL. #2646
  - Integrated another Phreeqc interface using direct memory access approach for reactive transport modeling. #2640 
  - Replaced the specific material properties of TwoPhaseFlowWithPP with generalized MPL. #2644
+ - Pass `dt` through interfaces instead of storage in process' data or coupled solutions. #2673
 
 #### Numerics
  - Generalized implementation for specification of the non-equilibrium initial states. #2633
