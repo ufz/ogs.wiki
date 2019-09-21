@@ -3,7 +3,7 @@
 ### New processes
 
 ### Other process' changes
- - Implemented surface sorption / desorption process simulation. #2658
+ - Surface sorption / desorption process implemented. #2658
  - Tag to fix amount of a KineticReactant in ChemistryLib. #2638
  - Replaced the material parameters of ThermoHydroMechanicsProcess with MPL. #2614
  - Explicit tag to set initial stresses in `SmallDeformation`, `ThermoMechancis`, `HydroMechanics`, and `RichardsMechanics` processes. #2635
