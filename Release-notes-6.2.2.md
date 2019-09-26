@@ -25,7 +25,7 @@
 #### Input and output
 
 ### Material models
- - New ParameterProperty can be used for heterogeneous spatial distributed MPL properties. #2616 #2683
+ - New ParameterProperty can be used for heterogeneous spatial distributed MPL properties. #2616, #2683
  - Include MFrontGenericInterface as submodule and update to version tfel-3.2.1. #2631
  - Add Mohr-Coulomb-Abbo-Sloan (and its orthotropic version) to MFront material models. #2634
  - Extend `LinearProperty` for linear dependency upon multiple dependent variables. #2649
