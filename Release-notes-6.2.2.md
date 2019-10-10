@@ -21,6 +21,7 @@
 #### Boundary condition
 
 #### Source term
+ - Line source terms are available. #2685
 
 #### Input and output
 
