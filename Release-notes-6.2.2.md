@@ -45,6 +45,7 @@
 - command line utility to interpolate equidistant raster files between two boundary rasters (for vertical refinement of subsurface layers). #2621
 - command line utility to convert 2D meshes into ESRI shape files. #2627
 - command line utility to conver netCDF-files into OGS meshes. #2654
+- command line utility for for 3D mesh to grid conversion. #2704
 
 ### New tools and CLI usage
 
