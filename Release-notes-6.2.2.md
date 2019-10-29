@@ -57,6 +57,7 @@
 
 ## Infrastructure
  - Update tetgen to version 1.5.1 released on 18. of August 2018. #2618
+ - Add options to enable gcc sanitizer flags. #2706
 
 ### Jenkins
 
