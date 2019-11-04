@@ -54,6 +54,7 @@
 ### Other notable code changes
 
 - Split BuildInfo from BaseLib into separate libs to reduce re-linking after changes in the info variables. #2625
+- Remove almost unused "named functions". #2708
 
 ## Infrastructure
  - Update tetgen to version 1.5.1 released on 18. of August 2018. #2618
