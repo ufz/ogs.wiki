@@ -21,6 +21,7 @@ To be released 15. of December 2019
 #### Parameter
 
 #### Boundary condition
+ - Add possibility to specify 'lower' dimensional Robin/Neumann boundary conditions. #2710
 
 #### Source term
  - Line source terms are available. #2685
