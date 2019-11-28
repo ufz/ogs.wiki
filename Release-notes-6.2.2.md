@@ -27,6 +27,7 @@ To be released 15. of December 2019
  - Line source terms are available. #2685
 
 #### Input and output
+ - [HT] Test if all the needed material properties read from project file. #2727
 
 ### Material models
  - New ParameterProperty can be used for heterogeneous spatial distributed MPL properties. #2616, #2683
