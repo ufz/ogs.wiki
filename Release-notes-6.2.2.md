@@ -76,7 +76,8 @@ To be released 15. of December 2019
 ### Web / Docs
 
 - Added links to latest benchmark pages to homepage, added sticky navigation. #2620
+- Website is now fully built (including generation of CSS and JS files) by Netlify, #2731
 
 ### Version info
 
-- Hugo 0.57 (for website generation). #2620
+- Hugo 0.60.1 (for website generation). #2731
