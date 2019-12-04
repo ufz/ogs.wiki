@@ -17,6 +17,7 @@ To be released 15. of December 2019
 #### Numerics
  - Generalized implementation for specification of the non-equilibrium initial states. #2633
  - Bulk element point mapping for tetrahedrons added. #2662
+ - Repeat time step if assembly failed. Specifically for MFront material models if the integration fails, the time step will be repeated given adaptive time stepping scheme. #2730
 
 #### Parameter
 
