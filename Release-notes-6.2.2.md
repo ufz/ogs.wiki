@@ -29,6 +29,7 @@ To be released 15. of December 2019
 
 #### Input and output
  - [HT] Test if all the needed material properties read from project file. #2727
+ - Extend internal state variables (MFront) output to TM, RM, and HM. #2732
 
 ### Material models
  - New ParameterProperty can be used for heterogeneous spatial distributed MPL properties. #2616, #2683
