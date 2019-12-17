@@ -74,6 +74,7 @@ To be released 15. of December 2019
 
 ### CMake options changes
 
+- Added option to set OGS_BUILD_PROCESSES=OFF to disable building of all processes. #2752
 
 ### Web / Docs
 
