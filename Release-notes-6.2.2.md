@@ -84,4 +84,4 @@ To be released 15. of December 2019
 ### Version info
 
 - Hugo 0.60.1 (for website generation). #2731
-- Conan 1.20.0, #2654
+- Conan 1.21.0, #2654, #2756
