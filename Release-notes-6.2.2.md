@@ -1,8 +1,4 @@
-To be released 15. of December 2019
-
 ## Features
-
-### New processes
 
 ### Other process' changes
  - Surface sorption / desorption process implemented. #2658
@@ -18,8 +14,6 @@ To be released 15. of December 2019
  - Generalized implementation for specification of the non-equilibrium initial states. #2633
  - Bulk element point mapping for tetrahedrons added. #2662
  - Repeat time step if assembly failed. Specifically for MFront material models if the integration fails, the time step will be repeated given adaptive time stepping scheme. #2730
-
-#### Parameter
 
 #### Boundary condition
  - Add possibility to specify 'lower' dimensional Robin/Neumann boundary conditions. #2710
@@ -45,17 +39,11 @@ To be released 15. of December 2019
 
  - A no longer used `RapidStnInterface` for `stn` files is dropped. The used `XmlStnInterface` remains. #2609
 
-### Testing and documentation
-
 ### New tools
 - command line utility to interpolate equidistant raster files between two boundary rasters (for vertical refinement of subsurface layers). #2621
 - command line utility to convert 2D meshes into ESRI shape files. #2627
 - command line utility to conver netCDF-files into OGS meshes. #2654
 - command line utility for for 3D mesh to grid conversion. #2704
-
-### New tools and CLI usage
-
-### Data Explorer
 
 ### Other notable code changes
 
