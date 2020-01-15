@@ -16,6 +16,8 @@ To be released 15. of March 2020
 
 #### Input and output
 
+- Output of surface fluxes for balance computations is now available for LiquidFlow process (PR #2760).
+
 ### Material models
 
 ### File I/O
