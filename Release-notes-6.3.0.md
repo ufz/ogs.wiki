@@ -28,6 +28,8 @@ To be released 15. of March 2020
 
 ### New tools and CLI usage
 
+- ExtractEntireSurface: The tool extracts either lines in case of a 2D bulk mesh as input or quads/triangles in case of a 3D bulk mesh as input (PR #2764).
+
 ### Data Explorer
 
 ### Other notable code changes
