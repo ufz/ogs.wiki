@@ -23,7 +23,7 @@ To be released 15. of March 2020
 ### File I/O
 
 ### Testing and documentation
-- A new test verifies the correct conversion from *PropertyType* enum to string and back
+- A new test verifies the correct conversion from *PropertyType* enum to string and back (PR #2770)
 
 ### New tools
 
