@@ -16,7 +16,7 @@ To be released 15. of March 2020
 
 #### Input and output
 
-- Output of surface fluxes (for 2D and 3D bulk domains) for balance computations is now available for LiquidFlow process (PR #2760).
+- Output of surface fluxes (for 2D and 3D bulk domains) for balance computations is now available for LiquidFlow process. PR #2760
 
 ### Material models
 
@@ -24,13 +24,13 @@ To be released 15. of March 2020
 ### File I/O
 
 ### Testing and documentation
-- A new test verifies the correct conversion from *PropertyType* enum to string and back (PR #2770)
+- A new test verifies the correct conversion from *PropertyType* enum to string and back. #2770
 
 ### New tools
 
 ### New tools and CLI usage
 
-- ExtractEntireSurface: The tool extracts either lines in case of a 2D bulk mesh as input or quads/triangles in case of a 3D bulk mesh as input (PR #2764).
+- ExtractEntireSurface: The tool extracts either lines in case of a 2D bulk mesh as input or quads/triangles in case of a 3D bulk mesh as input. #2764
 
 ### Data Explorer
 
