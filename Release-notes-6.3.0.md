@@ -42,6 +42,8 @@ To be released 15. of March 2020
 
 ### CMake options changes
 
+- Added version requirements file in json-format to have a single source used by CMake and the web site generator, #2783
+
 ### Web / Docs
 
 ### Version info
