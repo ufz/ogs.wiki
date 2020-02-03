@@ -21,6 +21,7 @@ To be released 15. of March 2020
 ### Material models
 
  - Enable orthotropy in MFront solid material model interface. #2774
+ - Enable shared medium definition for multiple materials. #2786
 ### File I/O
 
 ### Testing and documentation
