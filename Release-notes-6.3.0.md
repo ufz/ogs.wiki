@@ -23,6 +23,9 @@ To be released 15. of March 2020
  - Enable orthotropy in MFront solid material model interface. #2774
  - Enable shared medium definition for multiple materials. #2786
  - Implement van Genuchten saturation and relative permeability models in MPL. #2788
+ - Convert processes to use MPL for the fluid and porous media models:
+   - Hydro-mechanics. #2779
+   - Richards-mechanics. #2787
 
 ### File I/O
 
