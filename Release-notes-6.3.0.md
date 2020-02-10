@@ -7,6 +7,7 @@ To be released 15. of March 2020
 ### Other process' changes
 
 #### Numerics
+ - Pass `x_dot` to processes' assemble functions. Used by rate-dependent material models. #2795
 
 #### Parameter
 
