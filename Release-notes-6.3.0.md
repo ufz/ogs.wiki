@@ -8,6 +8,7 @@ To be released 15. of March 2020
 
 #### Numerics
  - Pass `x_dot` to processes' assemble functions. Used by rate-dependent material models. #2795
+ - triangular elements with 7 integration points (order 4). #2798
 
 #### Parameter
 
