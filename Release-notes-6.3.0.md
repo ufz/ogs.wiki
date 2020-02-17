@@ -19,6 +19,7 @@ To be released 15. of March 2020
 #### Input and output
 
 - Output of surface fluxes (for 2D and 3D bulk domains) for balance computations is now available for LiquidFlow process. PR #2760
+ - Compute and output element-average porosity in RichardsMechanics process. #2803
 
 ### Material models
 
