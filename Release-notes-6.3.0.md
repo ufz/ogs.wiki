@@ -28,6 +28,7 @@ To be released 15. of March 2020
  - Convert processes to use MPL for the fluid and porous media models:
    - Hydro-mechanics. #2779
    - Richards-mechanics. #2787
+ - Pass time increment dt to the material models. #2801
 
 ### File I/O
 
