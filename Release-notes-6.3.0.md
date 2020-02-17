@@ -1,4 +1,4 @@
-To be released 15. of March 2020
+To be released 10. of March 2020
 
 ## Features
 
