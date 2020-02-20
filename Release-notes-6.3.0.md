@@ -30,9 +30,9 @@ To be released 10. of March 2020
    - Hydro-mechanics. #2779
    - Richards-mechanics. #2787
  - Pass time increment dt to the material models. #2801
- - Implement mass balance porosity used in RichardsMechanics. #2804
  - Add initialValue(x, t) for material properties. #2804
-
+ - Implement mass balance porosity, used in RichardsMechanics. #2804
+ - Orthotropic permeability power law, used in RichardsMechanics. #2813
 ### File I/O
 
 ### Testing and documentation
