@@ -5,6 +5,7 @@ To be released 10. of March 2020
 ### New processes
 
 ### Other process' changes
+ - Richards mechanics process now correctly computes porosity changes in presence of swelling. #2825
 
 #### Numerics
  - Pass `x_dot` to processes' assemble functions. Used by rate-dependent material models. #2795
