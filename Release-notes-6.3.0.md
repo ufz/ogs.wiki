@@ -38,7 +38,7 @@ To be released 10. of March 2020
  - Add initialValue(x, t) for material properties. #2804
  - Implement mass balance porosity, used in RichardsMechanics. #2804, #2829
  - Orthotropic permeability power law, used in RichardsMechanics. #2813
- - Implement saturation dependent swelling, used in RichardsMechanics. #2819
+ - Implement saturation dependent swelling, used in RichardsMechanics. #2819, #2832
  - Bishop's effective stress models; power law and saturation cutoff, used in RichardsMechanics. #2823
 
 ### File I/O
