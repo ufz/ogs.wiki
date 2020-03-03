@@ -58,6 +58,8 @@ To be released 10. of March 2020
 
 ## Infrastructure
 
+- Added a Code of Conduct. #2834
+
 ### Jenkins
 
 ### CMake options changes
