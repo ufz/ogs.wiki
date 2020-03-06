@@ -8,6 +8,7 @@ To be released 10. of March 2020
  - Richards mechanics process now correctly computes porosity changes in presence of swelling. #2825
  - HydroMechanics process has now the option to use mass lumping. #2826
  - Reactive transport process has an optional mesh tag for restricting the place where chemical reactions take place within a specified subdomain. #2851
+ - HydroMechanics process now uses permeability in tensor form with corresponding output. #2848
 
 #### Numerics
  - Pass `x_dot` to processes' assemble functions. Used by rate-dependent material models. #2795
