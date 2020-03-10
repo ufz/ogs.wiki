@@ -71,3 +71,5 @@ To be released 10. of March 2020
 ### Web / Docs
 
 ### Version info
+
+- See [versions.json](https://github.com/ufz/ogs/blob/master/web/data/versions.json)
