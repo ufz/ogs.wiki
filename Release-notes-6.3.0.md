@@ -72,4 +72,4 @@ To be released 10. of March 2020
 
 ### Version info
 
-- See [versions.json](https://github.com/ufz/ogs/blob/master/web/data/versions.json)
+- See [versions.json](https://github.com/ufz/ogs/blob/6.3.0/web/data/versions.json)
