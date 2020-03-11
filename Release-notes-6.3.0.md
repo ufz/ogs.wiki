@@ -1,10 +1,7 @@
-To be released 10. of March 2020
 
 ## Features
 
-### New processes
-
-### Other process' changes
+### Process' changes
  - Richards mechanics process now correctly computes porosity changes in presence of swelling. #2825
  - HydroMechanics process has now the option to use mass lumping. #2826
  - HydroMechanics process now uses permeability in tensor form with corresponding output. #2848
@@ -14,15 +11,9 @@ To be released 10. of March 2020
  - Pass `x_dot` to processes' assemble functions. Used by rate-dependent material models. #2795
  - triangular elements with 7 integration points (order 4). #2798
 
-#### Parameter
-
-#### Boundary condition
-
-#### Source term
-
 #### Input and output
 
-- Output of surface fluxes (for 2D and 3D bulk domains) for balance computations is now available for LiquidFlow process. PR #2760
+- Output of surface fluxes (for 2D and 3D bulk domains) for balance computations is now available for LiquidFlow process. #2760
  - Compute and output element-average porosity in RichardsMechanics process. #2803
  - Output of fixed time when using IterationBasedTimeStepping is now available. #2831
 
@@ -50,25 +41,15 @@ To be released 10. of March 2020
 
 ### New tools
 
-### New tools and CLI usage
-
 - ExtractEntireSurface: The tool extracts either lines in case of a 2D bulk mesh as input or quads/triangles in case of a 3D bulk mesh as input. #2764
-
-### Data Explorer
-
-### Other notable code changes
 
 ## Infrastructure
 
 - Added a Code of Conduct. #2834
 
-### Jenkins
-
 ### CMake options changes
 
-- Added version requirements file in json-format to have a single source used by CMake and the web site generator, #2783
-
-### Web / Docs
+- Added version requirements file in json-format to have a single source used by CMake and the web site generator. #2783
 
 ### Version info
 
