@@ -17,6 +17,8 @@
 
 ## Infrastructure
 
+- Serial container image is built with Python enabled, #2765.
+
 ### CMake options changes
 
 ### Version info
