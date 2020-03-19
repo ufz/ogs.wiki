@@ -8,6 +8,8 @@
 
 ### Material models
 
+- New MPL property: CurveProperty #2857.
+
 ### File I/O
 
 ### Testing and documentation
