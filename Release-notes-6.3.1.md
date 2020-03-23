@@ -2,6 +2,8 @@
 
 ### Process' changes
 
+- LiquidFlow mv porosity/storage from MPL solid phase to medium scale. #2872
+
 #### Numerics
 
 #### Input and output
