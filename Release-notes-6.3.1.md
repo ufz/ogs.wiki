@@ -11,6 +11,7 @@
 ### Material models
 
 - New MPL property: CurveProperty #2857.
+- New MPL property: van Genuchten capillary pressure model with/wthout regularization #2874.
 
 ### File I/O
 
