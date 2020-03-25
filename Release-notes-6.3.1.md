@@ -2,7 +2,8 @@
 
 ### Process' changes
 
-- LiquidFlow mv porosity/storage from MPL solid phase to medium scale. #2872
+- LiquidFlow mv porosity/storage from MPL solid phase to medium scale #2872.
+- Rename Groundwater flow to SteadyStateDiffusion #2860.
 
 #### Numerics
 
@@ -11,7 +12,7 @@
 ### Material models
 
 - New MPL property: CurveProperty #2857.
-- New MPL property: van Genuchten capillary pressure model with/wthout regularization #2874.
+- New MPL property: van Genuchten capillary pressure model with/without regularization #2874.
 
 ### File I/O
 
