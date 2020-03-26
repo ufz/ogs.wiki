@@ -20,6 +20,7 @@
 
 ### New tools
 
+- tool to convert PVTU-meshes into regular, non-partishioned meshes and remove ghost information #2876
 
 ## Infrastructure
 
