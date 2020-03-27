@@ -25,6 +25,7 @@
 ## Infrastructure
 
 - Serial container image is built with Python enabled, #2765.
+- Added CMake-function `ogs_add_library()` as a drop-in replacement for the `add_library()`-function, #2881.
 
 ### CMake options changes
 
