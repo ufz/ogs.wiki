@@ -31,7 +31,13 @@
 
 - Serial container image is built with Python enabled, #2765.
 - Added CMake-function `ogs_add_library()` as a drop-in replacement for the `add_library()`-function, #2881.
+- Bumped minimum compiler and use `std::filesystem` for temporary file creation, #2827.
 
 ### CMake options changes
 
 ### Version info
+
+New minima (#2827):
+- gcc: `8.4`
+- clang: `9`
+- msvc: `2019`
