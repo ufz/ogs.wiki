@@ -38,6 +38,6 @@
 ### Version info
 
 New minima (#2827):
-- gcc: `8.4`
+- gcc: `8.3`
 - clang: `9`
 - msvc: `2019`
