@@ -9,6 +9,8 @@
 
 #### Numerics
 
+- Add bulk element mappings for triangles #2901.
+
 #### Input and output
 
 ### Material models
