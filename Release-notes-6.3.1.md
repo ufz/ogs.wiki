@@ -29,6 +29,7 @@
 
 - tool to convert PVTU-meshes into regular, non-partishioned meshes and remove ghost information #2876
 - Add prism element type to structure mesh generator tool #2903.
+- Create regular mesh consisting of pyramid elements #2909.
 
 ## Infrastructure
 
