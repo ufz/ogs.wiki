@@ -41,6 +41,8 @@
 
 ### CMake options changes
 
+- Removed option `OGS_USE_PCH`, added option `OGS_USE_UNITY_BUILDS` to speed up compilation by using [Unity builds](https://onqtam.com/programming/2019-12-20-pch-unity-cmake-3-16/). #2906
+
 ### Version info
 
 New minima (#2827):
