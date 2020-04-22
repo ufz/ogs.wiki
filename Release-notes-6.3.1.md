@@ -5,7 +5,8 @@
 - LiquidFlow mv porosity/storage from MPL solid phase to medium scale #2872.
 - Reactive transport process: enrich Phreeqc interface using direct memory access approach for equilibrium-controlled reactions #2883.
 - Rename Groundwater flow to SteadyStateDiffusion #2860.
-- ThermoHydroMechanics now accepts linear shape functions for displacement #2885
+- ThermoHydroMechanics now accepts linear shape functions for displacement #2885.
+- RichardsMechanics now uses the alternative mass balance formulation #2914.
 
 #### Numerics
 
