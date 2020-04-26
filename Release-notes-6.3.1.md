@@ -7,7 +7,7 @@
 - Rename Groundwater flow to SteadyStateDiffusion #2860.
 - ThermoHydroMechanics now accepts linear shape functions for displacement #2885.
 - Output intgration point data in RichardsMechanics process for proper restart option #2911.
-- RichardsMechanics now uses the alternative mass balance formulation #2914.
+- RichardsMechanics now uses the alternative mass balance formulation #2914, #2921.
 
 #### Numerics
 
