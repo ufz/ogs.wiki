@@ -40,6 +40,7 @@
 - Added CMake-function `ogs_add_library()` as a drop-in replacement for the `add_library()`-function, #2881.
 - Bumped minimum compiler and use `std::filesystem` for temporary file creation, #2827.
 - Replace `logog` logger with a modern and type safe [`spdlog`](https://github.com/gabime/spdlog) logger. It also includes the formatting library [`fmt`](https://fmt.dev/latest/index.html), which is a great alternative to the iostreams. #2875, #2873, #2891, #2882
+- Add GMRES restart option #2910.
 
 ### CMake options changes
 
