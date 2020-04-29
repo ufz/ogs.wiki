@@ -13,6 +13,7 @@
 
 - Add bulk element mappings for triangles #2901.
 - Add mapping from points of a pyramid face to points in the pyramid element #2913.
+- Remove unused time discretization schemes. Only backward Euler is being used #2908.
 
 #### Input and output
 
