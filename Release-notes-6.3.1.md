@@ -29,6 +29,8 @@
 
 ### Testing and documentation
 
+- Refactored FileTools.cpp to use std::filesystem, #2918.
+
 ### New tools
 
 - tool to convert PVTU-meshes into regular, non-partishioned meshes and remove ghost information #2876
