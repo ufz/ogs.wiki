@@ -44,6 +44,7 @@
 - Bumped minimum compiler and use `std::filesystem` for temporary file creation, #2827.
 - Replace `logog` logger with a modern and type safe [`spdlog`](https://github.com/gabime/spdlog) logger. It also includes the formatting library [`fmt`](https://fmt.dev/latest/index.html), which is a great alternative to the iostreams. #2875, #2873, #2891, #2882
 - Add GMRES restart option #2910.
+- More flexible algorithm to specify the file names of the output in the project file, #2927.
 
 ### CMake options changes
 
