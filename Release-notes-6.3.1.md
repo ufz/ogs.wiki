@@ -21,7 +21,7 @@
 
 - New MPL property: 
   * CurveProperty #2857.
-  * van Genuchten capillary pressure with/without regularization #2874.
+  * van Genuchten capillary pressure model. #2919, #2874.
   * Brooks-Corey capillary pressure #2874.
   * Liakopoulos capillary pressure #2874.
 
