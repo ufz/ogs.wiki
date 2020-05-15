@@ -8,6 +8,7 @@
 - ThermoHydroMechanics now accepts linear shape functions for displacement #2885.
 - Output intgration point data in RichardsMechanics process for proper restart option #2911.
 - RichardsMechanics now uses the alternative mass balance formulation #2914, #2921.
+- Computation of all secondary variables for output and restart in RichardsMechanics process is now consistent with the latest solution. #2936
 
 #### Numerics
 
@@ -47,6 +48,7 @@
 - Add GMRES restart option #2910.
 - More flexible algorithm to specify the file names of the output in the project file, #2927.
 - Now x_dot and dt are being passed to the `computeSecondaryVariables()` function allowing rate dependent secondary variable evaluation. #2935
+- The order of `postTimeStep()` and `computeSecondaryVariables()` has been changed, s.t. all quantities computed in the secondary variables computation are available before the post time-step call. #2936
 
 ### CMake options changes
 
