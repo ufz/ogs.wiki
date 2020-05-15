@@ -31,6 +31,7 @@
 ### Testing and documentation
 
 - Refactored FileTools.cpp to use std::filesystem, #2918.
+- Added docs on WSL usage, #2946.
 
 ### New tools
 
