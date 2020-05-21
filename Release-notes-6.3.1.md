@@ -26,6 +26,8 @@
   * Brooks-Corey capillary pressure #2874.
   * Liakopoulos capillary pressure #2874.
 
+ - Added back names of properties for better error messages. #2958
+ - Store propertie's definition scale for each property. #2958
  - Improve error handling in MPL when accessing a property of wrong type. #2941
 
 ### File I/O
