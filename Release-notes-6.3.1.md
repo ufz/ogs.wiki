@@ -32,6 +32,7 @@
  - Improve error handling in MPL when accessing a property of wrong type. #2941
 
 ### File I/O
+ - Add PVD output for all output domains, #2949.
 
 ### Testing and documentation
 
