@@ -9,6 +9,7 @@
 - Output intgration point data in RichardsMechanics process for proper restart option #2911.
 - RichardsMechanics now uses the alternative mass balance formulation #2914, #2921.
 - Computation of all secondary variables for output and restart in RichardsMechanics process is now consistent with the latest solution. #2936
+- RichardsMechanics now relies on the solid's bulk modulus and Biot coefficient to compute grain compressibility.  #2955
 
 #### Numerics
 
@@ -30,6 +31,7 @@
  - Added back names of properties for better error messages. #2958
  - Store propertie's definition scale for each property. #2958
  - Improve error handling in MPL when accessing a property of wrong type. #2941
+ - Add computation of bulk modulus for MFront solid material models. #2955
 
 ### File I/O
  - Add PVD output for all output domains, #2949.
