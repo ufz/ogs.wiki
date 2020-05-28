@@ -58,6 +58,7 @@
 - More flexible algorithm to specify the file names of the output in the project file, #2927.
 - Now x_dot and dt are being passed to the `computeSecondaryVariables()` function allowing rate dependent secondary variable evaluation. #2935
 - The order of `postTimeStep()` and `computeSecondaryVariables()` has been changed, s.t. all quantities computed in the secondary variables computation are available before the post time-step call. #2936
+- Added GitLab CI config. #2968
 
 ### CMake options changes
 
