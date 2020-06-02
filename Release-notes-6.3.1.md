@@ -40,6 +40,7 @@
 
 - Refactored FileTools.cpp to use std::filesystem, #2918.
 - Added docs on WSL usage, #2946.
+ - Test definitions in the project files now support regular expressions. #2945
 
 ### New tools
 
