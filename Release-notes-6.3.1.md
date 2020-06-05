@@ -49,6 +49,10 @@
 - Create regular mesh consisting of pyramid elements #2909.
 - [Fix] Correct reordering for pyramid elements in NodeReorder tool, #2937.
 
+### Data Explorer
+
+- added functionality to add an array to a 2D mesh based on a raster file #2984
+
 ## Infrastructure
 
 - Serial container image is built with Python enabled, #2765.
