@@ -20,6 +20,8 @@
 
 #### Input and output
 
+- Fixed bug of fixed time output not being written in case of repeated time step. #3000
+
 ### Material models
 
 - New MPL property: 
