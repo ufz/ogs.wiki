@@ -4,7 +4,7 @@
 
 - LiquidFlow mv porosity/storage from MPL solid phase to medium scale #2872.
 - Reactive transport process: enrich Phreeqc interface using direct memory access approach for equilibrium-controlled reactions #2883.
-- Reactive transport process: perform chemical calculation on the element level #2998.
+- Reactive transport process: perform chemical calculation on the element level #2998 #3001.
 - Rename Groundwater flow to SteadyStateDiffusion #2860.
 - ThermoHydroMechanics now accepts linear shape functions for displacement #2885.
 - Output intgration point data in RichardsMechanics process for proper restart option #2911.
