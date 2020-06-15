@@ -36,6 +36,8 @@
  - Improve error handling in MPL when accessing a property of wrong type. #2941
  - Add computation of bulk modulus for MFront solid material models. #2955
 
+ - Add solid pressure. Used by RichardsMechanics for solid density update. #2999
+
 ### File I/O
  - Add PVD output for all output domains, #2949.
 
