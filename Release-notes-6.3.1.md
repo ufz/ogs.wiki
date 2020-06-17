@@ -28,8 +28,7 @@
   * CurveProperty #2857.
   * van Genuchten capillary pressure model. #2919, #2874.
   * Regularized van Genuchten capillary pressure model. #2959.
-  * Brooks-Corey capillary pressure #2874.
-  * Liakopoulos capillary pressure #2874.
+  * PermeabilityMohrCoulombFailureIndexModel #2989
 
  - Added back names of properties for better error messages. #2958
  - Store propertie's definition scale for each property. #2958
