@@ -1,3 +1,5 @@
+- Change license to BSD-3-Clause, #2973.
+
 ## Features
 
 ### Process' changes
@@ -75,7 +77,4 @@
 
 ### Version info
 
-New minima (#2827):
-- gcc: `8.3`
-- clang: `9`
-- msvc: `2019`
+- New gcc minima: `9.0`, #3006.
