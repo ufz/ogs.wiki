@@ -78,4 +78,4 @@ This is the last release before the announced license change (see #2973 pull req
 
 ### Version info
 
-- New gcc minimum: `9.0`, #3006.
+- New gcc minimum: `9.0`. #3006
