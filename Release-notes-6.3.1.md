@@ -32,7 +32,6 @@ This is the last release before the announced license change (see #2973 pull req
   * van Genuchten capillary pressure model. #2919
   * Regularized van Genuchten capillary pressure model. #2959
   * PermeabilityMohrCoulombFailureIndexModel. #2989
-
 - Added back names of properties for better error messages. #2958
 - Store properties' definition scale for each property. #2958
 - Improve error handling in MPL when accessing a property of wrong type. #2941
