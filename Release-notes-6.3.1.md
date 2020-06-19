@@ -1,5 +1,3 @@
-- Change license to BSD-3-Clause, #2973.
-
 ## Features
 
 ### Process' changes
