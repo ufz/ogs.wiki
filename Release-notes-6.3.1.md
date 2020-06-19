@@ -38,6 +38,7 @@
  - Add computation of bulk modulus for MFront solid material models. #2955
 
  - Add solid pressure. Used by RichardsMechanics for solid density update. #2999
+ - Generalize exponential property, which now has an additive offset. #3008
 
 ### File I/O
  - Add PVD output for all output domains, #2949.
