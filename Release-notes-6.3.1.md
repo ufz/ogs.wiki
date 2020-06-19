@@ -10,7 +10,7 @@ This is the last release before the announced license change (see #2973 pull req
 - Reactive transport process: enrich Phreeqc interface using direct memory access approach for equilibrium-controlled reactions. #2883
 - Rename Groundwater flow to SteadyStateDiffusion. #2860
 - ThermoHydroMechanics now accepts linear shape functions for displacement. #2885
-- Output intgration point data in RichardsMechanics process for proper restart option. #2911
+- Output integration point data in RichardsMechanics process for proper restart option. #2911
 - RichardsMechanics now uses the alternative mass balance formulation. #2914, #2921
 - Computation of all secondary variables for output and restart in RichardsMechanics process is now consistent with the latest solution. #2936
 - RichardsMechanics now relies on the solid's bulk modulus and Biot coefficient to compute grain compressibility.  #2955
@@ -51,7 +51,7 @@ This is the last release before the announced license change (see #2973 pull req
 
 ### New tools
 
-- Tool to convert PVTU-meshes into regular, non-partishioned meshes and remove ghost information. #2876
+- Tool to convert PVTU-meshes into regular, non-partitioned meshes and remove ghost information. #2876
 - Add prism element type to structured mesh generator tool. #2903
 - Create regular mesh consisting of pyramid elements. #2909
 - Correct reordering for pyramid elements in NodeReorder tool. #2937
