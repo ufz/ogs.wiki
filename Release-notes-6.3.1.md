@@ -1,21 +1,25 @@
+## Overview
+
+This is the last release before the announced license change (see #2973 pull request), and we are moving to GitLab!
+
 ## Features
 
 ### Process' changes
 
-- LiquidFlow mv porosity/storage from MPL solid phase to medium scale #2872.
-- Reactive transport process: enrich Phreeqc interface using direct memory access approach for equilibrium-controlled reactions #2883.
-- Rename Groundwater flow to SteadyStateDiffusion #2860.
-- ThermoHydroMechanics now accepts linear shape functions for displacement #2885.
-- Output intgration point data in RichardsMechanics process for proper restart option #2911.
-- RichardsMechanics now uses the alternative mass balance formulation #2914, #2921.
+- LiquidFlow move porosity/storage from MPL solid phase to medium scale. #2872
+- Reactive transport process: enrich Phreeqc interface using direct memory access approach for equilibrium-controlled reactions. #2883
+- Rename Groundwater flow to SteadyStateDiffusion. #2860
+- ThermoHydroMechanics now accepts linear shape functions for displacement. #2885
+- Output intgration point data in RichardsMechanics process for proper restart option. #2911
+- RichardsMechanics now uses the alternative mass balance formulation. #2914, #2921
 - Computation of all secondary variables for output and restart in RichardsMechanics process is now consistent with the latest solution. #2936
 - RichardsMechanics now relies on the solid's bulk modulus and Biot coefficient to compute grain compressibility.  #2955
 
 #### Numerics
 
-- Add bulk element mappings for triangles #2901.
-- Add mapping from points of a pyramid face to points in the pyramid element #2913.
-- Remove unused time discretization schemes. Only backward Euler is being used #2908.
+- Add bulk element mappings for triangles. #2901
+- Add mapping from points of a pyramid face to points in the pyramid element. #2913
+- Remove unused time discretization schemes. Only backward Euler is being used now. This simplifies certain upcoming refactorings. #2908
 
 #### Input and output
 
@@ -27,15 +31,15 @@
   * CurveProperty. #2857
   * van Genuchten capillary pressure model. #2919
   * Regularized van Genuchten capillary pressure model. #2959
-  * PermeabilityMohrCoulombFailureIndexModel #2989
+  * PermeabilityMohrCoulombFailureIndexModel. #2989
 
- - Added back names of properties for better error messages. #2958
- - Store propertie's definition scale for each property. #2958
- - Improve error handling in MPL when accessing a property of wrong type. #2941
- - Add computation of bulk modulus for MFront solid material models. #2955
+- Added back names of properties for better error messages. #2958
+- Store properties' definition scale for each property. #2958
+- Improve error handling in MPL when accessing a property of wrong type. #2941
+- Add computation of bulk modulus for MFront solid material models. #2955
 
- - Add solid pressure. Used by RichardsMechanics for solid density update. #2999
- - Generalize exponential property, which now has an additive offset. #3008
+- Add solid pressure. Used by RichardsMechanics for solid density update. #2999
+- Generalize exponential property, which now has an additive offset. #3008
 
 ### File I/O
  - Add PVD output for all output domains, #2949.
@@ -55,7 +59,7 @@
 
 ### Data Explorer
 
-- added functionality to add an array to a 2D mesh based on a raster file #2984
+- added functionality to add an array to a 2D mesh based on a raster file. #2984
 
 ## Infrastructure
 
