@@ -1,6 +1,6 @@
 ## Overview
 
-This is the last release before the announced license change (see #2973 pull request), and we are moving to GitLab!
+This is the last release before the announced license change (see #2973 pull request), and we are moving to GitLab! GitHub has served us well in the past years but we would like to employ the more powerful feature set of GitLab. See the [announcement](https://discourse.opengeosys.org/t/development-will-be-moved-to-gitlab/529) for more details.
 
 ## Features
 
