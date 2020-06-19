@@ -42,33 +42,33 @@ This is the last release before the announced license change (see #2973 pull req
 - Generalize exponential property, which now has an additive offset. #3008
 
 ### File I/O
- - Add PVD output for all output domains, #2949.
+ - Write PVD files for each subdomain output. #2949.
 
 ### Testing and documentation
 
-- Refactored FileTools.cpp to use std::filesystem, #2918.
-- Added docs on WSL usage, #2946.
- - Test definitions in the project files now support regular expressions. #2945
+- Refactored FileTools.cpp to use std::filesystem. #2918
+- Added documentation on how to use windows subsystem for linux (WSL). #2946
+- Test definitions in the project files now support regular expressions. #2945
 
 ### New tools
 
-- tool to convert PVTU-meshes into regular, non-partishioned meshes and remove ghost information #2876
-- Add prism element type to structure mesh generator tool #2903.
-- Create regular mesh consisting of pyramid elements #2909.
-- [Fix] Correct reordering for pyramid elements in NodeReorder tool, #2937.
+- Tool to convert PVTU-meshes into regular, non-partishioned meshes and remove ghost information. #2876
+- Add prism element type to structured mesh generator tool. #2903
+- Create regular mesh consisting of pyramid elements. #2909
+- Correct reordering for pyramid elements in NodeReorder tool. #2937
 
 ### Data Explorer
 
-- added functionality to add an array to a 2D mesh based on a raster file. #2984
+- Adding an array to a 2D mesh based on a raster file is now possible. #2984
 
 ## Infrastructure
 
-- Serial container image is built with Python enabled, #2765.
-- Added CMake-function `ogs_add_library()` as a drop-in replacement for the `add_library()`-function, #2881.
-- Bumped minimum compiler and use `std::filesystem` for temporary file creation, #2827.
+- Serial container image is built with Python enabled. #2765
+- Added CMake-function `ogs_add_library()` as a drop-in replacement for the `add_library()`-function. #2881
+- Bumped minimum compiler and use `std::filesystem` for temporary file creation. #2827
 - Replace `logog` logger with a modern and type safe [`spdlog`](https://github.com/gabime/spdlog) logger. It also includes the formatting library [`fmt`](https://fmt.dev/latest/index.html), which is a great alternative to the iostreams. #2875, #2873, #2891, #2882
-- Add GMRES restart option #2910.
-- More flexible algorithm to specify the file names of the output in the project file, #2927.
+- Add GMRES restart to linear solver options. #2910
+- More flexible algorithm to specify the file names of the output in the project file. #2927
 - Now x_dot and dt are being passed to the `computeSecondaryVariables()` function allowing rate dependent secondary variable evaluation. #2935
 - The order of `postTimeStep()` and `computeSecondaryVariables()` has been changed, s.t. all quantities computed in the secondary variables computation are available before the post time-step call. #2936
 - Added GitLab CI config. #2968
@@ -79,4 +79,4 @@ This is the last release before the announced license change (see #2973 pull req
 
 ### Version info
 
-- New gcc minima: `9.0`, #3006.
+- New gcc minimum: `9.0`, #3006.
